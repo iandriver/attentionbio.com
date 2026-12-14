@@ -1,0 +1,168 @@
+{
+  "targets": 378,
+  "genes": 6443,
+  "contexts": [
+    "Jurkat",
+    "RPE1"
+  ],
+  "truth_shared_genes": 7196,
+  "truth_shared_targets": 378,
+  "excluded_ambiguous_reference_symbols": [
+    "HSPA14",
+    "TBCE"
+  ],
+  "baseline": {
+    "left_effect": {
+      "rmse": 0.19548569730846752,
+      "skill_vs_zero": -0.5738978493632987
+    },
+    "right_effect": {
+      "rmse": 0.2332496302575849,
+      "skill_vs_zero": -0.2818728612877479
+    },
+    "shared_mean": {
+      "rmse": 0.17960238330135705,
+      "skill_vs_zero": -0.6706398775400726
+    },
+    "context_contrast": {
+      "rmse": 0.2370907661315501,
+      "skill_vs_zero": 0.0
+    },
+    "target_context_interaction": {
+      "rmse": 0.22641152663515265,
+      "skill_vs_zero": 0.0
+    }
+  },
+  "comparisons": {
+    "F1": {
+      "left_effect": {
+        "rmse": 0.19058116300927658,
+        "skill_vs_zero": -0.49591360539728324,
+        "gain": 0.07798424396601528,
+        "target_bootstrap_95": [
+          0.04247544393786293,
+          0.11743685651430366
+        ],
+        "fraction_lower_error": 0.48677248677248675,
+        "n_lower_error": 184
+      },
+      "right_effect": {
+        "rmse": 0.22753153725751987,
+        "skill_vs_zero": -0.2197932540622003,
+        "gain": 0.06207960722554784,
+        "target_bootstrap_95": [
+          0.03860761358484131,
+          0.08679665479428092
+        ],
+        "fraction_lower_error": 0.5343915343915344,
+        "n_lower_error": 202
+      },
+      "shared_mean": {
+        "rmse": 0.16943480655461673,
+        "skill_vs_zero": -0.4868389005724225,
+        "gain": 0.18380097696765,
+        "target_bootstrap_95": [
+          0.14056907813242062,
+          0.23268486637713454
+        ],
+        "fraction_lower_error": 0.6111111111111112,
+        "n_lower_error": 231
+      },
+      "context_contrast": {
+        "rmse": 0.2476912303507648,
+        "skill_vs_zero": -0.0914201832103807,
+        "gain": -0.09142018321038062,
+        "target_bootstrap_95": [
+          -0.10124084586783542,
+          -0.08229618738284523
+        ],
+        "fraction_lower_error": 0.021164021164021163,
+        "n_lower_error": 8
+      },
+      "target_context_interaction": {
+        "rmse": 0.23797331254005977,
+        "skill_vs_zero": -0.10473838903412691,
+        "gain": -0.1047383890341271,
+        "target_bootstrap_95": [
+          -0.11366430026441555,
+          -0.09626678309021902
+        ],
+        "fraction_lower_error": 0.010582010582010581,
+        "n_lower_error": 4
+      }
+    },
+    "F2": {
+      "left_effect": {
+        "rmse": 0.19132465248443215,
+        "skill_vs_zero": -0.5076079978179933,
+        "gain": 0.06628985154530535,
+        "target_bootstrap_95": [
+          0.03684680937177576,
+          0.09922698419656295
+        ],
+        "fraction_lower_error": 0.47883597883597884,
+        "n_lower_error": 181
+      },
+      "right_effect": {
+        "rmse": 0.22880686465392208,
+        "skill_vs_zero": -0.23350559906494817,
+        "gain": 0.0483672622227996,
+        "target_bootstrap_95": [
+          0.027907128267524475,
+          0.06983041277701793
+        ],
+        "fraction_lower_error": 0.544973544973545,
+        "n_lower_error": 206
+      },
+      "shared_mean": {
+        "rmse": 0.17077586522968,
+        "skill_vs_zero": -0.5104683914939561,
+        "gain": 0.1601714860461162,
+        "target_bootstrap_95": [
+          0.12348148187172622,
+          0.20163963149059794
+        ],
+        "fraction_lower_error": 0.6349206349206349,
+        "n_lower_error": 240
+      },
+      "context_contrast": {
+        "rmse": 0.24750317844890518,
+        "skill_vs_zero": -0.08976355831939475,
+        "gain": -0.08976355831939481,
+        "target_bootstrap_95": [
+          -0.09967631133292569,
+          -0.08044989917526343
+        ],
+        "fraction_lower_error": 0.021164021164021163,
+        "n_lower_error": 8
+      },
+      "target_context_interaction": {
+        "rmse": 0.23770097461154,
+        "skill_vs_zero": -0.10221129885680202,
+        "gain": -0.10221129885680197,
+        "target_bootstrap_95": [
+          -0.11118411554570157,
+          -0.09353761410529837
+        ],
+        "fraction_lower_error": 0.010582010582010581,
+        "n_lower_error": 4
+      }
+    }
+  },
+  "reference": "K562 GWPS mean of guide CPMs; same log1p effect in both lines",
+  "effect_scale": "Log1p mean per-cell CPM relative to matched control mean CPM",
+  "bootstrap": "Paired targets with panel centring fixed; conditional on two screens",
+  "inputs": [
+    "vcc/xplatform_p400/real_Jurkat.h5ad",
+    "vcc/xplatform_RPE1_p400/real_RPE1.h5ad",
+    "vcc/substrate/K562_gwps_raw_bulk_01.h5ad",
+    "vcc_full1/Jurkat_F1/def_run_w37p3/dm2c/two_head.h5ad",
+    "vcc_full1/Jurkat_F2/def_run_w37p3/dm2c/two_head.h5ad",
+    "vcc_full1/RPE1_F1/def_run_w37p3/dm2c/two_head.h5ad",
+    "vcc_full1/RPE1_F2/def_run_w37p3/dm2c/two_head.h5ad",
+    "vcc_full1/Jurkat_F1/context_L.h5ad",
+    "vcc_full1/Jurkat_F2/context_L.h5ad",
+    "vcc_full1/RPE1_F1/context_L.h5ad",
+    "vcc_full1/RPE1_F2/context_L.h5ad"
+  ]
+}

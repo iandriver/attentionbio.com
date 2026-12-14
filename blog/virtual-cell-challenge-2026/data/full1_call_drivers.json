@@ -1,0 +1,2756 @@
+{
+  "prediction_arm": "FULL1 F1",
+  "sample": {
+    "seed": 20261209,
+    "targets": 64,
+    "cells_per_group": 128,
+    "shared_controls_per_line": 384,
+    "eligible_shared_targets": 320
+  },
+  "comparison": "Mann\u2013Whitney U with ties on per-cell CPM, BH < 0.05 within target",
+  "interpretation": "Distribution shape includes fractional zeros and relative spread; test is descriptive on these two proxy screens.",
+  "contexts": {
+    "Jurkat": {
+      "summary": {
+        "targets": 64,
+        "median_calls": {
+          "measured": 7.0,
+          "predicted": 269.0,
+          "predicted_mean_real_shape": 44.5,
+          "real_mean_predicted_shape": 172.5
+        },
+        "median_full_measured_calls": 7.0,
+        "median_full_predicted_calls": 269.0,
+        "extra_calls_on_swappable_genes": 20140,
+        "extra_calls_outside_swap": 6,
+        "extra_calls_retained_by": {
+          "mean_only": 1025,
+          "shape_only": 8803,
+          "either": 2167,
+          "neither": 8145
+        },
+        "mean_minus_shape_only_share_target_bootstrap_95": [
+          -0.4294522516375099,
+          -0.3440880001102792
+        ]
+      },
+      "per_target": [
+        {
+          "target": "ANKS6",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8436,
+          "full_measured_calls": 3,
+          "full_predicted_calls": 247,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 1,
+            "predicted": 247,
+            "predicted_mean_real_shape": 50,
+            "real_mean_predicted_shape": 122
+          },
+          "extra_predicted_calls": 246,
+          "extra_calls_retained_by": {
+            "mean_only": 12,
+            "shape_only": 65,
+            "either": 21,
+            "neither": 148
+          }
+        },
+        {
+          "target": "BOP1",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 191,
+          "full_predicted_calls": 120,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 191,
+            "predicted": 120,
+            "predicted_mean_real_shape": 5,
+            "real_mean_predicted_shape": 234
+          },
+          "extra_predicted_calls": 112,
+          "extra_calls_retained_by": {
+            "mean_only": 0,
+            "shape_only": 74,
+            "either": 4,
+            "neither": 34
+          }
+        },
+        {
+          "target": "BTF3L4",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 1,
+          "full_predicted_calls": 130,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 1,
+            "predicted": 130,
+            "predicted_mean_real_shape": 16,
+            "real_mean_predicted_shape": 105
+          },
+          "extra_predicted_calls": 129,
+          "extra_calls_retained_by": {
+            "mean_only": 1,
+            "shape_only": 67,
+            "either": 11,
+            "neither": 50
+          }
+        },
+        {
+          "target": "CCDC6",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 0,
+          "full_predicted_calls": 342,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 0,
+            "predicted": 342,
+            "predicted_mean_real_shape": 62,
+            "real_mean_predicted_shape": 161
+          },
+          "extra_predicted_calls": 342,
+          "extra_calls_retained_by": {
+            "mean_only": 18,
+            "shape_only": 103,
+            "either": 31,
+            "neither": 190
+          }
+        },
+        {
+          "target": "CDK2",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 0,
+          "full_predicted_calls": 291,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 0,
+            "predicted": 291,
+            "predicted_mean_real_shape": 41,
+            "real_mean_predicted_shape": 218
+          },
+          "extra_predicted_calls": 291,
+          "extra_calls_retained_by": {
+            "mean_only": 7,
+            "shape_only": 151,
+            "either": 22,
+            "neither": 111
+          }
+        },
+        {
+          "target": "CLASRP",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 128,
+          "full_predicted_calls": 423,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 128,
+            "predicted": 423,
+            "predicted_mean_real_shape": 107,
+            "real_mean_predicted_shape": 278
+          },
+          "extra_predicted_calls": 385,
+          "extra_calls_retained_by": {
+            "mean_only": 27,
+            "shape_only": 150,
+            "either": 31,
+            "neither": 177
+          }
+        },
+        {
+          "target": "COX10",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 91,
+          "full_predicted_calls": 443,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 91,
+            "predicted": 443,
+            "predicted_mean_real_shape": 91,
+            "real_mean_predicted_shape": 362
+          },
+          "extra_predicted_calls": 416,
+          "extra_calls_retained_by": {
+            "mean_only": 14,
+            "shape_only": 189,
+            "either": 47,
+            "neither": 166
+          }
+        },
+        {
+          "target": "DDN",
+          "all_eligible_genes": 8438,
+          "swappable_genes": 8438,
+          "full_measured_calls": 0,
+          "full_predicted_calls": 135,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 0,
+            "predicted": 135,
+            "predicted_mean_real_shape": 9,
+            "real_mean_predicted_shape": 75
+          },
+          "extra_predicted_calls": 135,
+          "extra_calls_retained_by": {
+            "mean_only": 1,
+            "shape_only": 56,
+            "either": 7,
+            "neither": 71
+          }
+        },
+        {
+          "target": "DHX30",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 28,
+          "full_predicted_calls": 132,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 28,
+            "predicted": 132,
+            "predicted_mean_real_shape": 6,
+            "real_mean_predicted_shape": 125
+          },
+          "extra_predicted_calls": 125,
+          "extra_calls_retained_by": {
+            "mean_only": 0,
+            "shape_only": 70,
+            "either": 3,
+            "neither": 52
+          }
+        },
+        {
+          "target": "DNAJA1",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 0,
+          "full_predicted_calls": 148,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 0,
+            "predicted": 148,
+            "predicted_mean_real_shape": 21,
+            "real_mean_predicted_shape": 131
+          },
+          "extra_predicted_calls": 148,
+          "extra_calls_retained_by": {
+            "mean_only": 2,
+            "shape_only": 93,
+            "either": 15,
+            "neither": 38
+          }
+        },
+        {
+          "target": "EARS2",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 4,
+          "full_predicted_calls": 201,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 4,
+            "predicted": 201,
+            "predicted_mean_real_shape": 25,
+            "real_mean_predicted_shape": 165
+          },
+          "extra_predicted_calls": 199,
+          "extra_calls_retained_by": {
+            "mean_only": 1,
+            "shape_only": 105,
+            "either": 16,
+            "neither": 77
+          }
+        },
+        {
+          "target": "EIF4G2",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 117,
+          "full_predicted_calls": 315,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 117,
+            "predicted": 315,
+            "predicted_mean_real_shape": 49,
+            "real_mean_predicted_shape": 317
+          },
+          "extra_predicted_calls": 275,
+          "extra_calls_retained_by": {
+            "mean_only": 4,
+            "shape_only": 170,
+            "either": 30,
+            "neither": 71
+          }
+        },
+        {
+          "target": "EIF4H",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 32,
+          "full_predicted_calls": 313,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 32,
+            "predicted": 313,
+            "predicted_mean_real_shape": 44,
+            "real_mean_predicted_shape": 256
+          },
+          "extra_predicted_calls": 300,
+          "extra_calls_retained_by": {
+            "mean_only": 4,
+            "shape_only": 171,
+            "either": 24,
+            "neither": 101
+          }
+        },
+        {
+          "target": "ELOB",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8436,
+          "full_measured_calls": 141,
+          "full_predicted_calls": 360,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 139,
+            "predicted": 360,
+            "predicted_mean_real_shape": 125,
+            "real_mean_predicted_shape": 289
+          },
+          "extra_predicted_calls": 315,
+          "extra_calls_retained_by": {
+            "mean_only": 21,
+            "shape_only": 129,
+            "either": 47,
+            "neither": 118
+          }
+        },
+        {
+          "target": "FOLR3",
+          "all_eligible_genes": 8438,
+          "swappable_genes": 8437,
+          "full_measured_calls": 4,
+          "full_predicted_calls": 164,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 3,
+            "predicted": 164,
+            "predicted_mean_real_shape": 11,
+            "real_mean_predicted_shape": 121
+          },
+          "extra_predicted_calls": 164,
+          "extra_calls_retained_by": {
+            "mean_only": 2,
+            "shape_only": 85,
+            "either": 6,
+            "neither": 71
+          }
+        },
+        {
+          "target": "HSD17B10",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8436,
+          "full_measured_calls": 0,
+          "full_predicted_calls": 592,
+          "full_extra_calls_outside_swap": 1,
+          "calls": {
+            "measured": 0,
+            "predicted": 591,
+            "predicted_mean_real_shape": 82,
+            "real_mean_predicted_shape": 358
+          },
+          "extra_predicted_calls": 591,
+          "extra_calls_retained_by": {
+            "mean_only": 21,
+            "shape_only": 274,
+            "either": 52,
+            "neither": 244
+          }
+        },
+        {
+          "target": "KDM1A",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8436,
+          "full_measured_calls": 64,
+          "full_predicted_calls": 862,
+          "full_extra_calls_outside_swap": 1,
+          "calls": {
+            "measured": 64,
+            "predicted": 861,
+            "predicted_mean_real_shape": 356,
+            "real_mean_predicted_shape": 393
+          },
+          "extra_predicted_calls": 830,
+          "extra_calls_retained_by": {
+            "mean_only": 152,
+            "shape_only": 213,
+            "either": 106,
+            "neither": 359
+          }
+        },
+        {
+          "target": "KEAP1",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 51,
+          "full_predicted_calls": 337,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 51,
+            "predicted": 337,
+            "predicted_mean_real_shape": 111,
+            "real_mean_predicted_shape": 279
+          },
+          "extra_predicted_calls": 322,
+          "extra_calls_retained_by": {
+            "mean_only": 14,
+            "shape_only": 137,
+            "either": 60,
+            "neither": 111
+          }
+        },
+        {
+          "target": "KIAA1143",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 1,
+          "full_predicted_calls": 90,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 1,
+            "predicted": 90,
+            "predicted_mean_real_shape": 3,
+            "real_mean_predicted_shape": 70
+          },
+          "extra_predicted_calls": 89,
+          "extra_calls_retained_by": {
+            "mean_only": 0,
+            "shape_only": 54,
+            "either": 2,
+            "neither": 33
+          }
+        },
+        {
+          "target": "KRT17",
+          "all_eligible_genes": 8438,
+          "swappable_genes": 8438,
+          "full_measured_calls": 0,
+          "full_predicted_calls": 113,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 0,
+            "predicted": 113,
+            "predicted_mean_real_shape": 12,
+            "real_mean_predicted_shape": 63
+          },
+          "extra_predicted_calls": 113,
+          "extra_calls_retained_by": {
+            "mean_only": 2,
+            "shape_only": 41,
+            "either": 4,
+            "neither": 66
+          }
+        },
+        {
+          "target": "LST1",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 0,
+          "full_predicted_calls": 116,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 0,
+            "predicted": 116,
+            "predicted_mean_real_shape": 17,
+            "real_mean_predicted_shape": 83
+          },
+          "extra_predicted_calls": 116,
+          "extra_calls_retained_by": {
+            "mean_only": 6,
+            "shape_only": 56,
+            "either": 9,
+            "neither": 45
+          }
+        },
+        {
+          "target": "LTBP3",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 8,
+          "full_predicted_calls": 122,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 8,
+            "predicted": 122,
+            "predicted_mean_real_shape": 10,
+            "real_mean_predicted_shape": 108
+          },
+          "extra_predicted_calls": 121,
+          "extra_calls_retained_by": {
+            "mean_only": 1,
+            "shape_only": 73,
+            "either": 8,
+            "neither": 39
+          }
+        },
+        {
+          "target": "MBD3",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 38,
+          "full_predicted_calls": 359,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 38,
+            "predicted": 359,
+            "predicted_mean_real_shape": 141,
+            "real_mean_predicted_shape": 211
+          },
+          "extra_predicted_calls": 350,
+          "extra_calls_retained_by": {
+            "mean_only": 29,
+            "shape_only": 113,
+            "either": 54,
+            "neither": 154
+          }
+        },
+        {
+          "target": "MBTPS2",
+          "all_eligible_genes": 8438,
+          "swappable_genes": 8437,
+          "full_measured_calls": 71,
+          "full_predicted_calls": 397,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 71,
+            "predicted": 397,
+            "predicted_mean_real_shape": 123,
+            "real_mean_predicted_shape": 293
+          },
+          "extra_predicted_calls": 366,
+          "extra_calls_retained_by": {
+            "mean_only": 15,
+            "shape_only": 143,
+            "either": 46,
+            "neither": 162
+          }
+        },
+        {
+          "target": "MRPL16",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 82,
+          "full_predicted_calls": 593,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 82,
+            "predicted": 593,
+            "predicted_mean_real_shape": 82,
+            "real_mean_predicted_shape": 442
+          },
+          "extra_predicted_calls": 568,
+          "extra_calls_retained_by": {
+            "mean_only": 12,
+            "shape_only": 282,
+            "either": 51,
+            "neither": 223
+          }
+        },
+        {
+          "target": "MRPL3",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 82,
+          "full_predicted_calls": 549,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 82,
+            "predicted": 549,
+            "predicted_mean_real_shape": 71,
+            "real_mean_predicted_shape": 464
+          },
+          "extra_predicted_calls": 517,
+          "extra_calls_retained_by": {
+            "mean_only": 8,
+            "shape_only": 299,
+            "either": 43,
+            "neither": 167
+          }
+        },
+        {
+          "target": "MRPL34",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 351,
+          "full_predicted_calls": 805,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 351,
+            "predicted": 805,
+            "predicted_mean_real_shape": 219,
+            "real_mean_predicted_shape": 625
+          },
+          "extra_predicted_calls": 703,
+          "extra_calls_retained_by": {
+            "mean_only": 49,
+            "shape_only": 296,
+            "either": 75,
+            "neither": 283
+          }
+        },
+        {
+          "target": "MRPL41",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 93,
+          "full_predicted_calls": 556,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 93,
+            "predicted": 556,
+            "predicted_mean_real_shape": 100,
+            "real_mean_predicted_shape": 430
+          },
+          "extra_predicted_calls": 526,
+          "extra_calls_retained_by": {
+            "mean_only": 16,
+            "shape_only": 230,
+            "either": 55,
+            "neither": 225
+          }
+        },
+        {
+          "target": "MRPS5",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 2,
+          "full_predicted_calls": 423,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 2,
+            "predicted": 423,
+            "predicted_mean_real_shape": 72,
+            "real_mean_predicted_shape": 291
+          },
+          "extra_predicted_calls": 423,
+          "extra_calls_retained_by": {
+            "mean_only": 9,
+            "shape_only": 192,
+            "either": 53,
+            "neither": 169
+          }
+        },
+        {
+          "target": "MVK",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 68,
+          "full_predicted_calls": 174,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 68,
+            "predicted": 174,
+            "predicted_mean_real_shape": 48,
+            "real_mean_predicted_shape": 167
+          },
+          "extra_predicted_calls": 159,
+          "extra_calls_retained_by": {
+            "mean_only": 5,
+            "shape_only": 70,
+            "either": 20,
+            "neither": 64
+          }
+        },
+        {
+          "target": "NAA35",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 5,
+          "full_predicted_calls": 182,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 5,
+            "predicted": 182,
+            "predicted_mean_real_shape": 13,
+            "real_mean_predicted_shape": 160
+          },
+          "extra_predicted_calls": 177,
+          "extra_calls_retained_by": {
+            "mean_only": 1,
+            "shape_only": 111,
+            "either": 5,
+            "neither": 60
+          }
+        },
+        {
+          "target": "NDUFA3",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 146,
+          "full_predicted_calls": 241,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 146,
+            "predicted": 241,
+            "predicted_mean_real_shape": 25,
+            "real_mean_predicted_shape": 235
+          },
+          "extra_predicted_calls": 224,
+          "extra_calls_retained_by": {
+            "mean_only": 3,
+            "shape_only": 120,
+            "either": 5,
+            "neither": 96
+          }
+        },
+        {
+          "target": "ORC4",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8436,
+          "full_measured_calls": 1,
+          "full_predicted_calls": 299,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 0,
+            "predicted": 298,
+            "predicted_mean_real_shape": 11,
+            "real_mean_predicted_shape": 178
+          },
+          "extra_predicted_calls": 298,
+          "extra_calls_retained_by": {
+            "mean_only": 3,
+            "shape_only": 142,
+            "either": 7,
+            "neither": 146
+          }
+        },
+        {
+          "target": "PCBP1",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 638,
+          "full_predicted_calls": 727,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 638,
+            "predicted": 727,
+            "predicted_mean_real_shape": 353,
+            "real_mean_predicted_shape": 660
+          },
+          "extra_predicted_calls": 502,
+          "extra_calls_retained_by": {
+            "mean_only": 43,
+            "shape_only": 189,
+            "either": 64,
+            "neither": 206
+          }
+        },
+        {
+          "target": "PCNX3",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 1,
+          "full_predicted_calls": 371,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 1,
+            "predicted": 371,
+            "predicted_mean_real_shape": 72,
+            "real_mean_predicted_shape": 234
+          },
+          "extra_predicted_calls": 370,
+          "extra_calls_retained_by": {
+            "mean_only": 12,
+            "shape_only": 153,
+            "either": 46,
+            "neither": 159
+          }
+        },
+        {
+          "target": "PDCD6IP",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 0,
+          "full_predicted_calls": 298,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 0,
+            "predicted": 298,
+            "predicted_mean_real_shape": 45,
+            "real_mean_predicted_shape": 165
+          },
+          "extra_predicted_calls": 298,
+          "extra_calls_retained_by": {
+            "mean_only": 10,
+            "shape_only": 107,
+            "either": 22,
+            "neither": 159
+          }
+        },
+        {
+          "target": "PMPCB",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 47,
+          "full_predicted_calls": 385,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 47,
+            "predicted": 385,
+            "predicted_mean_real_shape": 53,
+            "real_mean_predicted_shape": 351
+          },
+          "extra_predicted_calls": 372,
+          "extra_calls_retained_by": {
+            "mean_only": 4,
+            "shape_only": 207,
+            "either": 35,
+            "neither": 126
+          }
+        },
+        {
+          "target": "POGLUT3",
+          "all_eligible_genes": 8438,
+          "swappable_genes": 8438,
+          "full_measured_calls": 0,
+          "full_predicted_calls": 409,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 0,
+            "predicted": 409,
+            "predicted_mean_real_shape": 39,
+            "real_mean_predicted_shape": 193
+          },
+          "extra_predicted_calls": 409,
+          "extra_calls_retained_by": {
+            "mean_only": 11,
+            "shape_only": 147,
+            "either": 24,
+            "neither": 227
+          }
+        },
+        {
+          "target": "PPME1",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 1,
+          "full_predicted_calls": 187,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 1,
+            "predicted": 187,
+            "predicted_mean_real_shape": 24,
+            "real_mean_predicted_shape": 102
+          },
+          "extra_predicted_calls": 186,
+          "extra_calls_retained_by": {
+            "mean_only": 4,
+            "shape_only": 74,
+            "either": 12,
+            "neither": 96
+          }
+        },
+        {
+          "target": "PPP2R1A",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8436,
+          "full_measured_calls": 0,
+          "full_predicted_calls": 129,
+          "full_extra_calls_outside_swap": 1,
+          "calls": {
+            "measured": 0,
+            "predicted": 128,
+            "predicted_mean_real_shape": 13,
+            "real_mean_predicted_shape": 104
+          },
+          "extra_predicted_calls": 128,
+          "extra_calls_retained_by": {
+            "mean_only": 1,
+            "shape_only": 68,
+            "either": 9,
+            "neither": 50
+          }
+        },
+        {
+          "target": "PPP6C",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 35,
+          "full_predicted_calls": 152,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 35,
+            "predicted": 152,
+            "predicted_mean_real_shape": 14,
+            "real_mean_predicted_shape": 145
+          },
+          "extra_predicted_calls": 149,
+          "extra_calls_retained_by": {
+            "mean_only": 1,
+            "shape_only": 83,
+            "either": 9,
+            "neither": 56
+          }
+        },
+        {
+          "target": "PRKRIP1",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 0,
+          "full_predicted_calls": 133,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 0,
+            "predicted": 133,
+            "predicted_mean_real_shape": 8,
+            "real_mean_predicted_shape": 71
+          },
+          "extra_predicted_calls": 133,
+          "extra_calls_retained_by": {
+            "mean_only": 0,
+            "shape_only": 40,
+            "either": 4,
+            "neither": 89
+          }
+        },
+        {
+          "target": "PTPN11",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 0,
+          "full_predicted_calls": 243,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 0,
+            "predicted": 243,
+            "predicted_mean_real_shape": 49,
+            "real_mean_predicted_shape": 144
+          },
+          "extra_predicted_calls": 243,
+          "extra_calls_retained_by": {
+            "mean_only": 6,
+            "shape_only": 82,
+            "either": 32,
+            "neither": 123
+          }
+        },
+        {
+          "target": "RARS2",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8435,
+          "full_measured_calls": 15,
+          "full_predicted_calls": 894,
+          "full_extra_calls_outside_swap": 2,
+          "calls": {
+            "measured": 15,
+            "predicted": 889,
+            "predicted_mean_real_shape": 192,
+            "real_mean_predicted_shape": 668
+          },
+          "extra_predicted_calls": 877,
+          "extra_calls_retained_by": {
+            "mean_only": 38,
+            "shape_only": 467,
+            "either": 136,
+            "neither": 236
+          }
+        },
+        {
+          "target": "RBM15",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 19,
+          "full_predicted_calls": 556,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 19,
+            "predicted": 556,
+            "predicted_mean_real_shape": 193,
+            "real_mean_predicted_shape": 389
+          },
+          "extra_predicted_calls": 545,
+          "extra_calls_retained_by": {
+            "mean_only": 45,
+            "shape_only": 214,
+            "either": 119,
+            "neither": 167
+          }
+        },
+        {
+          "target": "RNF14",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 1,
+          "full_predicted_calls": 151,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 1,
+            "predicted": 151,
+            "predicted_mean_real_shape": 9,
+            "real_mean_predicted_shape": 99
+          },
+          "extra_predicted_calls": 150,
+          "extra_calls_retained_by": {
+            "mean_only": 3,
+            "shape_only": 73,
+            "either": 4,
+            "neither": 70
+          }
+        },
+        {
+          "target": "RNF20",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 916,
+          "full_predicted_calls": 1718,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 916,
+            "predicted": 1718,
+            "predicted_mean_real_shape": 944,
+            "real_mean_predicted_shape": 1299
+          },
+          "extra_predicted_calls": 1276,
+          "extra_calls_retained_by": {
+            "mean_only": 208,
+            "shape_only": 454,
+            "either": 220,
+            "neither": 394
+          }
+        },
+        {
+          "target": "RNF8",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 4,
+          "full_predicted_calls": 193,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 4,
+            "predicted": 193,
+            "predicted_mean_real_shape": 33,
+            "real_mean_predicted_shape": 115
+          },
+          "extra_predicted_calls": 191,
+          "extra_calls_retained_by": {
+            "mean_only": 6,
+            "shape_only": 71,
+            "either": 16,
+            "neither": 98
+          }
+        },
+        {
+          "target": "RTEL1",
+          "all_eligible_genes": 8438,
+          "swappable_genes": 8438,
+          "full_measured_calls": 13,
+          "full_predicted_calls": 194,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 13,
+            "predicted": 194,
+            "predicted_mean_real_shape": 50,
+            "real_mean_predicted_shape": 152
+          },
+          "extra_predicted_calls": 190,
+          "extra_calls_retained_by": {
+            "mean_only": 10,
+            "shape_only": 76,
+            "either": 25,
+            "neither": 79
+          }
+        },
+        {
+          "target": "SIRT7",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8436,
+          "full_measured_calls": 759,
+          "full_predicted_calls": 881,
+          "full_extra_calls_outside_swap": 1,
+          "calls": {
+            "measured": 759,
+            "predicted": 880,
+            "predicted_mean_real_shape": 202,
+            "real_mean_predicted_shape": 951
+          },
+          "extra_predicted_calls": 683,
+          "extra_calls_retained_by": {
+            "mean_only": 18,
+            "shape_only": 411,
+            "either": 57,
+            "neither": 197
+          }
+        },
+        {
+          "target": "SMG5",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 962,
+          "full_predicted_calls": 654,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 962,
+            "predicted": 654,
+            "predicted_mean_real_shape": 538,
+            "real_mean_predicted_shape": 759
+          },
+          "extra_predicted_calls": 429,
+          "extra_calls_retained_by": {
+            "mean_only": 53,
+            "shape_only": 171,
+            "either": 90,
+            "neither": 115
+          }
+        },
+        {
+          "target": "SRSF11",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 1,
+          "full_predicted_calls": 197,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 1,
+            "predicted": 197,
+            "predicted_mean_real_shape": 33,
+            "real_mean_predicted_shape": 109
+          },
+          "extra_predicted_calls": 196,
+          "extra_calls_retained_by": {
+            "mean_only": 4,
+            "shape_only": 70,
+            "either": 16,
+            "neither": 106
+          }
+        },
+        {
+          "target": "SRSF6",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 3,
+          "full_predicted_calls": 170,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 3,
+            "predicted": 170,
+            "predicted_mean_real_shape": 17,
+            "real_mean_predicted_shape": 114
+          },
+          "extra_predicted_calls": 169,
+          "extra_calls_retained_by": {
+            "mean_only": 3,
+            "shape_only": 78,
+            "either": 9,
+            "neither": 79
+          }
+        },
+        {
+          "target": "TARDBP",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 921,
+          "full_predicted_calls": 403,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 921,
+            "predicted": 403,
+            "predicted_mean_real_shape": 219,
+            "real_mean_predicted_shape": 602
+          },
+          "extra_predicted_calls": 275,
+          "extra_calls_retained_by": {
+            "mean_only": 13,
+            "shape_only": 109,
+            "either": 50,
+            "neither": 103
+          }
+        },
+        {
+          "target": "TBC1D28",
+          "all_eligible_genes": 8438,
+          "swappable_genes": 8438,
+          "full_measured_calls": 0,
+          "full_predicted_calls": 164,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 0,
+            "predicted": 164,
+            "predicted_mean_real_shape": 5,
+            "real_mean_predicted_shape": 91
+          },
+          "extra_predicted_calls": 164,
+          "extra_calls_retained_by": {
+            "mean_only": 1,
+            "shape_only": 69,
+            "either": 2,
+            "neither": 92
+          }
+        },
+        {
+          "target": "TIMM8A",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 1,
+          "full_predicted_calls": 229,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 1,
+            "predicted": 229,
+            "predicted_mean_real_shape": 34,
+            "real_mean_predicted_shape": 130
+          },
+          "extra_predicted_calls": 228,
+          "extra_calls_retained_by": {
+            "mean_only": 11,
+            "shape_only": 86,
+            "either": 16,
+            "neither": 115
+          }
+        },
+        {
+          "target": "TMEM242",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 13,
+          "full_predicted_calls": 355,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 13,
+            "predicted": 355,
+            "predicted_mean_real_shape": 48,
+            "real_mean_predicted_shape": 264
+          },
+          "extra_predicted_calls": 352,
+          "extra_calls_retained_by": {
+            "mean_only": 5,
+            "shape_only": 176,
+            "either": 30,
+            "neither": 141
+          }
+        },
+        {
+          "target": "TUBB2A",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 1,
+          "full_predicted_calls": 146,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 1,
+            "predicted": 146,
+            "predicted_mean_real_shape": 8,
+            "real_mean_predicted_shape": 101
+          },
+          "extra_predicted_calls": 145,
+          "extra_calls_retained_by": {
+            "mean_only": 1,
+            "shape_only": 67,
+            "either": 5,
+            "neither": 72
+          }
+        },
+        {
+          "target": "UBA52",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 13,
+          "full_predicted_calls": 509,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 13,
+            "predicted": 509,
+            "predicted_mean_real_shape": 94,
+            "real_mean_predicted_shape": 304
+          },
+          "extra_predicted_calls": 507,
+          "extra_calls_retained_by": {
+            "mean_only": 24,
+            "shape_only": 206,
+            "either": 45,
+            "neither": 232
+          }
+        },
+        {
+          "target": "UBTF",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 8,
+          "full_predicted_calls": 80,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 8,
+            "predicted": 80,
+            "predicted_mean_real_shape": 5,
+            "real_mean_predicted_shape": 60
+          },
+          "extra_predicted_calls": 75,
+          "extra_calls_retained_by": {
+            "mean_only": 0,
+            "shape_only": 30,
+            "either": 0,
+            "neither": 45
+          }
+        },
+        {
+          "target": "UXS1",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 6,
+          "full_predicted_calls": 210,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 6,
+            "predicted": 210,
+            "predicted_mean_real_shape": 40,
+            "real_mean_predicted_shape": 125
+          },
+          "extra_predicted_calls": 205,
+          "extra_calls_retained_by": {
+            "mean_only": 8,
+            "shape_only": 74,
+            "either": 13,
+            "neither": 110
+          }
+        },
+        {
+          "target": "ZNF253",
+          "all_eligible_genes": 8438,
+          "swappable_genes": 8438,
+          "full_measured_calls": 0,
+          "full_predicted_calls": 149,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 0,
+            "predicted": 149,
+            "predicted_mean_real_shape": 12,
+            "real_mean_predicted_shape": 68
+          },
+          "extra_predicted_calls": 149,
+          "extra_calls_retained_by": {
+            "mean_only": 3,
+            "shape_only": 43,
+            "either": 6,
+            "neither": 97
+          }
+        },
+        {
+          "target": "ZNF292",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 18,
+          "full_predicted_calls": 89,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 18,
+            "predicted": 89,
+            "predicted_mean_real_shape": 33,
+            "real_mean_predicted_shape": 112
+          },
+          "extra_predicted_calls": 83,
+          "extra_calls_retained_by": {
+            "mean_only": 3,
+            "shape_only": 47,
+            "either": 13,
+            "neither": 20
+          }
+        },
+        {
+          "target": "ZRSR2",
+          "all_eligible_genes": 8437,
+          "swappable_genes": 8437,
+          "full_measured_calls": 1,
+          "full_predicted_calls": 386,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 1,
+            "predicted": 386,
+            "predicted_mean_real_shape": 102,
+            "real_mean_predicted_shape": 232
+          },
+          "extra_predicted_calls": 386,
+          "extra_calls_retained_by": {
+            "mean_only": 16,
+            "shape_only": 137,
+            "either": 68,
+            "neither": 165
+          }
+        }
+      ]
+    },
+    "RPE1": {
+      "summary": {
+        "targets": 64,
+        "median_calls": {
+          "measured": 19.5,
+          "predicted": 244.5,
+          "predicted_mean_real_shape": 57.5,
+          "real_mean_predicted_shape": 206.0
+        },
+        "median_full_measured_calls": 19.5,
+        "median_full_predicted_calls": 244.5,
+        "extra_calls_on_swappable_genes": 16517,
+        "extra_calls_outside_swap": 3,
+        "extra_calls_retained_by": {
+          "mean_only": 1154,
+          "shape_only": 7292,
+          "either": 2023,
+          "neither": 6048
+        },
+        "mean_minus_shape_only_share_target_bootstrap_95": [
+          -0.42287668230817865,
+          -0.3219322918406748
+        ]
+      },
+      "per_target": [
+        {
+          "target": "ANKS6",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 8,
+          "full_predicted_calls": 247,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 8,
+            "predicted": 247,
+            "predicted_mean_real_shape": 56,
+            "real_mean_predicted_shape": 167
+          },
+          "extra_predicted_calls": 246,
+          "extra_calls_retained_by": {
+            "mean_only": 16,
+            "shape_only": 103,
+            "either": 20,
+            "neither": 107
+          }
+        },
+        {
+          "target": "BOP1",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 2,
+          "full_predicted_calls": 163,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 2,
+            "predicted": 163,
+            "predicted_mean_real_shape": 36,
+            "real_mean_predicted_shape": 137
+          },
+          "extra_predicted_calls": 162,
+          "extra_calls_retained_by": {
+            "mean_only": 6,
+            "shape_only": 79,
+            "either": 14,
+            "neither": 63
+          }
+        },
+        {
+          "target": "BTF3L4",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 1,
+          "full_predicted_calls": 124,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 1,
+            "predicted": 124,
+            "predicted_mean_real_shape": 31,
+            "real_mean_predicted_shape": 98
+          },
+          "extra_predicted_calls": 123,
+          "extra_calls_retained_by": {
+            "mean_only": 5,
+            "shape_only": 57,
+            "either": 17,
+            "neither": 44
+          }
+        },
+        {
+          "target": "CCDC6",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 18,
+          "full_predicted_calls": 362,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 18,
+            "predicted": 362,
+            "predicted_mean_real_shape": 125,
+            "real_mean_predicted_shape": 230
+          },
+          "extra_predicted_calls": 357,
+          "extra_calls_retained_by": {
+            "mean_only": 33,
+            "shape_only": 121,
+            "either": 53,
+            "neither": 150
+          }
+        },
+        {
+          "target": "CDK2",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 112,
+          "full_predicted_calls": 293,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 112,
+            "predicted": 293,
+            "predicted_mean_real_shape": 101,
+            "real_mean_predicted_shape": 255
+          },
+          "extra_predicted_calls": 274,
+          "extra_calls_retained_by": {
+            "mean_only": 12,
+            "shape_only": 112,
+            "either": 51,
+            "neither": 99
+          }
+        },
+        {
+          "target": "CLASRP",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 170,
+          "full_predicted_calls": 352,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 170,
+            "predicted": 352,
+            "predicted_mean_real_shape": 143,
+            "real_mean_predicted_shape": 237
+          },
+          "extra_predicted_calls": 305,
+          "extra_calls_retained_by": {
+            "mean_only": 38,
+            "shape_only": 101,
+            "either": 30,
+            "neither": 136
+          }
+        },
+        {
+          "target": "COX10",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 5,
+          "full_predicted_calls": 364,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 5,
+            "predicted": 364,
+            "predicted_mean_real_shape": 86,
+            "real_mean_predicted_shape": 271
+          },
+          "extra_predicted_calls": 363,
+          "extra_calls_retained_by": {
+            "mean_only": 19,
+            "shape_only": 167,
+            "either": 47,
+            "neither": 130
+          }
+        },
+        {
+          "target": "DDN",
+          "all_eligible_genes": 8379,
+          "swappable_genes": 8378,
+          "full_measured_calls": 5,
+          "full_predicted_calls": 109,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 5,
+            "predicted": 109,
+            "predicted_mean_real_shape": 31,
+            "real_mean_predicted_shape": 56
+          },
+          "extra_predicted_calls": 108,
+          "extra_calls_retained_by": {
+            "mean_only": 7,
+            "shape_only": 28,
+            "either": 7,
+            "neither": 66
+          }
+        },
+        {
+          "target": "DHX30",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8377,
+          "full_measured_calls": 25,
+          "full_predicted_calls": 144,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 25,
+            "predicted": 144,
+            "predicted_mean_real_shape": 8,
+            "real_mean_predicted_shape": 134
+          },
+          "extra_predicted_calls": 139,
+          "extra_calls_retained_by": {
+            "mean_only": 0,
+            "shape_only": 88,
+            "either": 5,
+            "neither": 46
+          }
+        },
+        {
+          "target": "DNAJA1",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 0,
+          "full_predicted_calls": 111,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 0,
+            "predicted": 111,
+            "predicted_mean_real_shape": 11,
+            "real_mean_predicted_shape": 102
+          },
+          "extra_predicted_calls": 111,
+          "extra_calls_retained_by": {
+            "mean_only": 0,
+            "shape_only": 64,
+            "either": 6,
+            "neither": 41
+          }
+        },
+        {
+          "target": "EARS2",
+          "all_eligible_genes": 8379,
+          "swappable_genes": 8379,
+          "full_measured_calls": 425,
+          "full_predicted_calls": 213,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 425,
+            "predicted": 213,
+            "predicted_mean_real_shape": 57,
+            "real_mean_predicted_shape": 304
+          },
+          "extra_predicted_calls": 180,
+          "extra_calls_retained_by": {
+            "mean_only": 7,
+            "shape_only": 101,
+            "either": 22,
+            "neither": 50
+          }
+        },
+        {
+          "target": "EIF4G2",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 257,
+          "full_predicted_calls": 290,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 257,
+            "predicted": 290,
+            "predicted_mean_real_shape": 136,
+            "real_mean_predicted_shape": 316
+          },
+          "extra_predicted_calls": 237,
+          "extra_calls_retained_by": {
+            "mean_only": 30,
+            "shape_only": 101,
+            "either": 38,
+            "neither": 68
+          }
+        },
+        {
+          "target": "EIF4H",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 33,
+          "full_predicted_calls": 263,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 33,
+            "predicted": 263,
+            "predicted_mean_real_shape": 67,
+            "real_mean_predicted_shape": 217
+          },
+          "extra_predicted_calls": 254,
+          "extra_calls_retained_by": {
+            "mean_only": 3,
+            "shape_only": 128,
+            "either": 32,
+            "neither": 91
+          }
+        },
+        {
+          "target": "ELOB",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8375,
+          "full_measured_calls": 1141,
+          "full_predicted_calls": 374,
+          "full_extra_calls_outside_swap": 1,
+          "calls": {
+            "measured": 1139,
+            "predicted": 373,
+            "predicted_mean_real_shape": 367,
+            "real_mean_predicted_shape": 617
+          },
+          "extra_predicted_calls": 201,
+          "extra_calls_retained_by": {
+            "mean_only": 31,
+            "shape_only": 83,
+            "either": 33,
+            "neither": 54
+          }
+        },
+        {
+          "target": "FOLR3",
+          "all_eligible_genes": 8379,
+          "swappable_genes": 8379,
+          "full_measured_calls": 0,
+          "full_predicted_calls": 114,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 0,
+            "predicted": 114,
+            "predicted_mean_real_shape": 20,
+            "real_mean_predicted_shape": 65
+          },
+          "extra_predicted_calls": 114,
+          "extra_calls_retained_by": {
+            "mean_only": 4,
+            "shape_only": 42,
+            "either": 8,
+            "neither": 60
+          }
+        },
+        {
+          "target": "HSD17B10",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 1,
+          "full_predicted_calls": 461,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 1,
+            "predicted": 461,
+            "predicted_mean_real_shape": 68,
+            "real_mean_predicted_shape": 338
+          },
+          "extra_predicted_calls": 461,
+          "extra_calls_retained_by": {
+            "mean_only": 15,
+            "shape_only": 232,
+            "either": 45,
+            "neither": 169
+          }
+        },
+        {
+          "target": "KDM1A",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 150,
+          "full_predicted_calls": 680,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 150,
+            "predicted": 680,
+            "predicted_mean_real_shape": 316,
+            "real_mean_predicted_shape": 382
+          },
+          "extra_predicted_calls": 644,
+          "extra_calls_retained_by": {
+            "mean_only": 126,
+            "shape_only": 182,
+            "either": 77,
+            "neither": 259
+          }
+        },
+        {
+          "target": "KEAP1",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 270,
+          "full_predicted_calls": 302,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 270,
+            "predicted": 302,
+            "predicted_mean_real_shape": 199,
+            "real_mean_predicted_shape": 271
+          },
+          "extra_predicted_calls": 247,
+          "extra_calls_retained_by": {
+            "mean_only": 24,
+            "shape_only": 103,
+            "either": 37,
+            "neither": 83
+          }
+        },
+        {
+          "target": "KIAA1143",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 0,
+          "full_predicted_calls": 101,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 0,
+            "predicted": 101,
+            "predicted_mean_real_shape": 18,
+            "real_mean_predicted_shape": 90
+          },
+          "extra_predicted_calls": 101,
+          "extra_calls_retained_by": {
+            "mean_only": 2,
+            "shape_only": 62,
+            "either": 10,
+            "neither": 27
+          }
+        },
+        {
+          "target": "KRT17",
+          "all_eligible_genes": 8379,
+          "swappable_genes": 8378,
+          "full_measured_calls": 1,
+          "full_predicted_calls": 100,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 1,
+            "predicted": 100,
+            "predicted_mean_real_shape": 14,
+            "real_mean_predicted_shape": 66
+          },
+          "extra_predicted_calls": 100,
+          "extra_calls_retained_by": {
+            "mean_only": 5,
+            "shape_only": 40,
+            "either": 2,
+            "neither": 53
+          }
+        },
+        {
+          "target": "LST1",
+          "all_eligible_genes": 8379,
+          "swappable_genes": 8379,
+          "full_measured_calls": 0,
+          "full_predicted_calls": 102,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 0,
+            "predicted": 102,
+            "predicted_mean_real_shape": 18,
+            "real_mean_predicted_shape": 94
+          },
+          "extra_predicted_calls": 102,
+          "extra_calls_retained_by": {
+            "mean_only": 3,
+            "shape_only": 54,
+            "either": 10,
+            "neither": 35
+          }
+        },
+        {
+          "target": "LTBP3",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 1,
+          "full_predicted_calls": 88,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 1,
+            "predicted": 88,
+            "predicted_mean_real_shape": 20,
+            "real_mean_predicted_shape": 89
+          },
+          "extra_predicted_calls": 88,
+          "extra_calls_retained_by": {
+            "mean_only": 4,
+            "shape_only": 38,
+            "either": 10,
+            "neither": 36
+          }
+        },
+        {
+          "target": "MBD3",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 9,
+          "full_predicted_calls": 283,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 9,
+            "predicted": 283,
+            "predicted_mean_real_shape": 103,
+            "real_mean_predicted_shape": 154
+          },
+          "extra_predicted_calls": 281,
+          "extra_calls_retained_by": {
+            "mean_only": 30,
+            "shape_only": 76,
+            "either": 40,
+            "neither": 135
+          }
+        },
+        {
+          "target": "MBTPS2",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 27,
+          "full_predicted_calls": 258,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 27,
+            "predicted": 258,
+            "predicted_mean_real_shape": 45,
+            "real_mean_predicted_shape": 252
+          },
+          "extra_predicted_calls": 251,
+          "extra_calls_retained_by": {
+            "mean_only": 6,
+            "shape_only": 154,
+            "either": 19,
+            "neither": 72
+          }
+        },
+        {
+          "target": "MRPL16",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 2,
+          "full_predicted_calls": 356,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 2,
+            "predicted": 356,
+            "predicted_mean_real_shape": 54,
+            "real_mean_predicted_shape": 279
+          },
+          "extra_predicted_calls": 356,
+          "extra_calls_retained_by": {
+            "mean_only": 3,
+            "shape_only": 196,
+            "either": 39,
+            "neither": 118
+          }
+        },
+        {
+          "target": "MRPL3",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 0,
+          "full_predicted_calls": 440,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 0,
+            "predicted": 440,
+            "predicted_mean_real_shape": 76,
+            "real_mean_predicted_shape": 272
+          },
+          "extra_predicted_calls": 440,
+          "extra_calls_retained_by": {
+            "mean_only": 21,
+            "shape_only": 190,
+            "either": 41,
+            "neither": 188
+          }
+        },
+        {
+          "target": "MRPL34",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8376,
+          "full_measured_calls": 985,
+          "full_predicted_calls": 574,
+          "full_extra_calls_outside_swap": 2,
+          "calls": {
+            "measured": 985,
+            "predicted": 571,
+            "predicted_mean_real_shape": 361,
+            "real_mean_predicted_shape": 736
+          },
+          "extra_predicted_calls": 408,
+          "extra_calls_retained_by": {
+            "mean_only": 42,
+            "shape_only": 175,
+            "either": 58,
+            "neither": 133
+          }
+        },
+        {
+          "target": "MRPL41",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 5,
+          "full_predicted_calls": 397,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 5,
+            "predicted": 397,
+            "predicted_mean_real_shape": 71,
+            "real_mean_predicted_shape": 250
+          },
+          "extra_predicted_calls": 396,
+          "extra_calls_retained_by": {
+            "mean_only": 14,
+            "shape_only": 161,
+            "either": 38,
+            "neither": 183
+          }
+        },
+        {
+          "target": "MRPS5",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 0,
+          "full_predicted_calls": 268,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 0,
+            "predicted": 268,
+            "predicted_mean_real_shape": 55,
+            "real_mean_predicted_shape": 183
+          },
+          "extra_predicted_calls": 268,
+          "extra_calls_retained_by": {
+            "mean_only": 6,
+            "shape_only": 112,
+            "either": 33,
+            "neither": 117
+          }
+        },
+        {
+          "target": "MVK",
+          "all_eligible_genes": 8379,
+          "swappable_genes": 8378,
+          "full_measured_calls": 145,
+          "full_predicted_calls": 181,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 142,
+            "predicted": 181,
+            "predicted_mean_real_shape": 65,
+            "real_mean_predicted_shape": 207
+          },
+          "extra_predicted_calls": 159,
+          "extra_calls_retained_by": {
+            "mean_only": 4,
+            "shape_only": 72,
+            "either": 19,
+            "neither": 64
+          }
+        },
+        {
+          "target": "NAA35",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 119,
+          "full_predicted_calls": 194,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 119,
+            "predicted": 194,
+            "predicted_mean_real_shape": 33,
+            "real_mean_predicted_shape": 173
+          },
+          "extra_predicted_calls": 178,
+          "extra_calls_retained_by": {
+            "mean_only": 3,
+            "shape_only": 88,
+            "either": 13,
+            "neither": 74
+          }
+        },
+        {
+          "target": "NDUFA3",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 462,
+          "full_predicted_calls": 212,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 462,
+            "predicted": 212,
+            "predicted_mean_real_shape": 74,
+            "real_mean_predicted_shape": 271
+          },
+          "extra_predicted_calls": 173,
+          "extra_calls_retained_by": {
+            "mean_only": 2,
+            "shape_only": 96,
+            "either": 13,
+            "neither": 62
+          }
+        },
+        {
+          "target": "ORC4",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 26,
+          "full_predicted_calls": 264,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 26,
+            "predicted": 264,
+            "predicted_mean_real_shape": 73,
+            "real_mean_predicted_shape": 200
+          },
+          "extra_predicted_calls": 257,
+          "extra_calls_retained_by": {
+            "mean_only": 13,
+            "shape_only": 95,
+            "either": 37,
+            "neither": 112
+          }
+        },
+        {
+          "target": "PCBP1",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 415,
+          "full_predicted_calls": 545,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 415,
+            "predicted": 545,
+            "predicted_mean_real_shape": 267,
+            "real_mean_predicted_shape": 492
+          },
+          "extra_predicted_calls": 435,
+          "extra_calls_retained_by": {
+            "mean_only": 45,
+            "shape_only": 156,
+            "either": 77,
+            "neither": 157
+          }
+        },
+        {
+          "target": "PCNX3",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 21,
+          "full_predicted_calls": 296,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 21,
+            "predicted": 296,
+            "predicted_mean_real_shape": 58,
+            "real_mean_predicted_shape": 235
+          },
+          "extra_predicted_calls": 289,
+          "extra_calls_retained_by": {
+            "mean_only": 10,
+            "shape_only": 142,
+            "either": 26,
+            "neither": 111
+          }
+        },
+        {
+          "target": "PDCD6IP",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 0,
+          "full_predicted_calls": 233,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 0,
+            "predicted": 233,
+            "predicted_mean_real_shape": 31,
+            "real_mean_predicted_shape": 173
+          },
+          "extra_predicted_calls": 233,
+          "extra_calls_retained_by": {
+            "mean_only": 4,
+            "shape_only": 107,
+            "either": 17,
+            "neither": 105
+          }
+        },
+        {
+          "target": "PMPCB",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 348,
+          "full_predicted_calls": 354,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 348,
+            "predicted": 354,
+            "predicted_mean_real_shape": 63,
+            "real_mean_predicted_shape": 488
+          },
+          "extra_predicted_calls": 277,
+          "extra_calls_retained_by": {
+            "mean_only": 2,
+            "shape_only": 190,
+            "either": 29,
+            "neither": 56
+          }
+        },
+        {
+          "target": "POGLUT3",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 1,
+          "full_predicted_calls": 346,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 1,
+            "predicted": 346,
+            "predicted_mean_real_shape": 101,
+            "real_mean_predicted_shape": 198
+          },
+          "extra_predicted_calls": 345,
+          "extra_calls_retained_by": {
+            "mean_only": 36,
+            "shape_only": 109,
+            "either": 39,
+            "neither": 161
+          }
+        },
+        {
+          "target": "PPME1",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 2,
+          "full_predicted_calls": 199,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 2,
+            "predicted": 199,
+            "predicted_mean_real_shape": 31,
+            "real_mean_predicted_shape": 163
+          },
+          "extra_predicted_calls": 197,
+          "extra_calls_retained_by": {
+            "mean_only": 6,
+            "shape_only": 107,
+            "either": 17,
+            "neither": 67
+          }
+        },
+        {
+          "target": "PPP2R1A",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 920,
+          "full_predicted_calls": 138,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 920,
+            "predicted": 138,
+            "predicted_mean_real_shape": 66,
+            "real_mean_predicted_shape": 487
+          },
+          "extra_predicted_calls": 91,
+          "extra_calls_retained_by": {
+            "mean_only": 3,
+            "shape_only": 61,
+            "either": 7,
+            "neither": 20
+          }
+        },
+        {
+          "target": "PPP6C",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8377,
+          "full_measured_calls": 133,
+          "full_predicted_calls": 187,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 132,
+            "predicted": 186,
+            "predicted_mean_real_shape": 25,
+            "real_mean_predicted_shape": 227
+          },
+          "extra_predicted_calls": 160,
+          "extra_calls_retained_by": {
+            "mean_only": 1,
+            "shape_only": 88,
+            "either": 13,
+            "neither": 58
+          }
+        },
+        {
+          "target": "PRKRIP1",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 0,
+          "full_predicted_calls": 129,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 0,
+            "predicted": 129,
+            "predicted_mean_real_shape": 28,
+            "real_mean_predicted_shape": 75
+          },
+          "extra_predicted_calls": 129,
+          "extra_calls_retained_by": {
+            "mean_only": 5,
+            "shape_only": 41,
+            "either": 10,
+            "neither": 73
+          }
+        },
+        {
+          "target": "PTPN11",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 5,
+          "full_predicted_calls": 192,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 5,
+            "predicted": 192,
+            "predicted_mean_real_shape": 40,
+            "real_mean_predicted_shape": 143
+          },
+          "extra_predicted_calls": 190,
+          "extra_calls_retained_by": {
+            "mean_only": 8,
+            "shape_only": 83,
+            "either": 21,
+            "neither": 78
+          }
+        },
+        {
+          "target": "RARS2",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8377,
+          "full_measured_calls": 49,
+          "full_predicted_calls": 697,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 48,
+            "predicted": 696,
+            "predicted_mean_real_shape": 182,
+            "real_mean_predicted_shape": 566
+          },
+          "extra_predicted_calls": 679,
+          "extra_calls_retained_by": {
+            "mean_only": 35,
+            "shape_only": 347,
+            "either": 112,
+            "neither": 185
+          }
+        },
+        {
+          "target": "RBM15",
+          "all_eligible_genes": 8379,
+          "swappable_genes": 8379,
+          "full_measured_calls": 46,
+          "full_predicted_calls": 496,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 46,
+            "predicted": 496,
+            "predicted_mean_real_shape": 208,
+            "real_mean_predicted_shape": 307
+          },
+          "extra_predicted_calls": 478,
+          "extra_calls_retained_by": {
+            "mean_only": 69,
+            "shape_only": 150,
+            "either": 83,
+            "neither": 176
+          }
+        },
+        {
+          "target": "RNF14",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 3,
+          "full_predicted_calls": 103,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 3,
+            "predicted": 103,
+            "predicted_mean_real_shape": 15,
+            "real_mean_predicted_shape": 99
+          },
+          "extra_predicted_calls": 102,
+          "extra_calls_retained_by": {
+            "mean_only": 1,
+            "shape_only": 55,
+            "either": 7,
+            "neither": 39
+          }
+        },
+        {
+          "target": "RNF20",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 1536,
+          "full_predicted_calls": 1393,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 1536,
+            "predicted": 1393,
+            "predicted_mean_real_shape": 1092,
+            "real_mean_predicted_shape": 1216
+          },
+          "extra_predicted_calls": 875,
+          "extra_calls_retained_by": {
+            "mean_only": 191,
+            "shape_only": 251,
+            "either": 152,
+            "neither": 281
+          }
+        },
+        {
+          "target": "RNF8",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 16,
+          "full_predicted_calls": 169,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 16,
+            "predicted": 169,
+            "predicted_mean_real_shape": 17,
+            "real_mean_predicted_shape": 169
+          },
+          "extra_predicted_calls": 165,
+          "extra_calls_retained_by": {
+            "mean_only": 0,
+            "shape_only": 99,
+            "either": 10,
+            "neither": 56
+          }
+        },
+        {
+          "target": "RTEL1",
+          "all_eligible_genes": 8379,
+          "swappable_genes": 8379,
+          "full_measured_calls": 191,
+          "full_predicted_calls": 183,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 191,
+            "predicted": 183,
+            "predicted_mean_real_shape": 93,
+            "real_mean_predicted_shape": 205
+          },
+          "extra_predicted_calls": 159,
+          "extra_calls_retained_by": {
+            "mean_only": 14,
+            "shape_only": 66,
+            "either": 24,
+            "neither": 55
+          }
+        },
+        {
+          "target": "SIRT7",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 651,
+          "full_predicted_calls": 855,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 651,
+            "predicted": 855,
+            "predicted_mean_real_shape": 221,
+            "real_mean_predicted_shape": 1061
+          },
+          "extra_predicted_calls": 666,
+          "extra_calls_retained_by": {
+            "mean_only": 17,
+            "shape_only": 402,
+            "either": 87,
+            "neither": 160
+          }
+        },
+        {
+          "target": "SMG5",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 2532,
+          "full_predicted_calls": 608,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 2532,
+            "predicted": 608,
+            "predicted_mean_real_shape": 1447,
+            "real_mean_predicted_shape": 894
+          },
+          "extra_predicted_calls": 298,
+          "extra_calls_retained_by": {
+            "mean_only": 61,
+            "shape_only": 106,
+            "either": 60,
+            "neither": 71
+          }
+        },
+        {
+          "target": "SRSF11",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 3,
+          "full_predicted_calls": 156,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 3,
+            "predicted": 156,
+            "predicted_mean_real_shape": 44,
+            "real_mean_predicted_shape": 134
+          },
+          "extra_predicted_calls": 154,
+          "extra_calls_retained_by": {
+            "mean_only": 4,
+            "shape_only": 75,
+            "either": 19,
+            "neither": 56
+          }
+        },
+        {
+          "target": "SRSF6",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 25,
+          "full_predicted_calls": 189,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 25,
+            "predicted": 189,
+            "predicted_mean_real_shape": 33,
+            "real_mean_predicted_shape": 168
+          },
+          "extra_predicted_calls": 184,
+          "extra_calls_retained_by": {
+            "mean_only": 5,
+            "shape_only": 89,
+            "either": 17,
+            "neither": 73
+          }
+        },
+        {
+          "target": "TARDBP",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 284,
+          "full_predicted_calls": 360,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 284,
+            "predicted": 360,
+            "predicted_mean_real_shape": 126,
+            "real_mean_predicted_shape": 406
+          },
+          "extra_predicted_calls": 314,
+          "extra_calls_retained_by": {
+            "mean_only": 8,
+            "shape_only": 153,
+            "either": 52,
+            "neither": 101
+          }
+        },
+        {
+          "target": "TBC1D28",
+          "all_eligible_genes": 8379,
+          "swappable_genes": 8379,
+          "full_measured_calls": 0,
+          "full_predicted_calls": 216,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 0,
+            "predicted": 216,
+            "predicted_mean_real_shape": 22,
+            "real_mean_predicted_shape": 134
+          },
+          "extra_predicted_calls": 216,
+          "extra_calls_retained_by": {
+            "mean_only": 1,
+            "shape_only": 90,
+            "either": 16,
+            "neither": 109
+          }
+        },
+        {
+          "target": "TIMM8A",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 7,
+          "full_predicted_calls": 210,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 7,
+            "predicted": 210,
+            "predicted_mean_real_shape": 54,
+            "real_mean_predicted_shape": 136
+          },
+          "extra_predicted_calls": 209,
+          "extra_calls_retained_by": {
+            "mean_only": 8,
+            "shape_only": 87,
+            "either": 22,
+            "neither": 92
+          }
+        },
+        {
+          "target": "TMEM242",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 6,
+          "full_predicted_calls": 297,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 6,
+            "predicted": 297,
+            "predicted_mean_real_shape": 78,
+            "real_mean_predicted_shape": 216
+          },
+          "extra_predicted_calls": 295,
+          "extra_calls_retained_by": {
+            "mean_only": 14,
+            "shape_only": 143,
+            "either": 43,
+            "neither": 95
+          }
+        },
+        {
+          "target": "TUBB2A",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 37,
+          "full_predicted_calls": 180,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 37,
+            "predicted": 180,
+            "predicted_mean_real_shape": 24,
+            "real_mean_predicted_shape": 189
+          },
+          "extra_predicted_calls": 173,
+          "extra_calls_retained_by": {
+            "mean_only": 2,
+            "shape_only": 97,
+            "either": 8,
+            "neither": 66
+          }
+        },
+        {
+          "target": "UBA52",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 793,
+          "full_predicted_calls": 360,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 793,
+            "predicted": 360,
+            "predicted_mean_real_shape": 281,
+            "real_mean_predicted_shape": 478
+          },
+          "extra_predicted_calls": 258,
+          "extra_calls_retained_by": {
+            "mean_only": 39,
+            "shape_only": 97,
+            "either": 45,
+            "neither": 77
+          }
+        },
+        {
+          "target": "UBTF",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8377,
+          "full_measured_calls": 8,
+          "full_predicted_calls": 88,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 8,
+            "predicted": 88,
+            "predicted_mean_real_shape": 15,
+            "real_mean_predicted_shape": 66
+          },
+          "extra_predicted_calls": 85,
+          "extra_calls_retained_by": {
+            "mean_only": 3,
+            "shape_only": 39,
+            "either": 4,
+            "neither": 39
+          }
+        },
+        {
+          "target": "UXS1",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 13,
+          "full_predicted_calls": 242,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 13,
+            "predicted": 242,
+            "predicted_mean_real_shape": 47,
+            "real_mean_predicted_shape": 174
+          },
+          "extra_predicted_calls": 235,
+          "extra_calls_retained_by": {
+            "mean_only": 8,
+            "shape_only": 113,
+            "either": 22,
+            "neither": 92
+          }
+        },
+        {
+          "target": "ZNF253",
+          "all_eligible_genes": 8379,
+          "swappable_genes": 8379,
+          "full_measured_calls": 1,
+          "full_predicted_calls": 147,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 1,
+            "predicted": 147,
+            "predicted_mean_real_shape": 10,
+            "real_mean_predicted_shape": 123
+          },
+          "extra_predicted_calls": 147,
+          "extra_calls_retained_by": {
+            "mean_only": 2,
+            "shape_only": 81,
+            "either": 6,
+            "neither": 58
+          }
+        },
+        {
+          "target": "ZNF292",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 163,
+          "full_predicted_calls": 152,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 163,
+            "predicted": 152,
+            "predicted_mean_real_shape": 50,
+            "real_mean_predicted_shape": 222
+          },
+          "extra_predicted_calls": 135,
+          "extra_calls_retained_by": {
+            "mean_only": 5,
+            "shape_only": 80,
+            "either": 14,
+            "neither": 36
+          }
+        },
+        {
+          "target": "ZRSR2",
+          "all_eligible_genes": 8378,
+          "swappable_genes": 8378,
+          "full_measured_calls": 45,
+          "full_predicted_calls": 267,
+          "full_extra_calls_outside_swap": 0,
+          "calls": {
+            "measured": 45,
+            "predicted": 267,
+            "predicted_mean_real_shape": 77,
+            "real_mean_predicted_shape": 198
+          },
+          "extra_predicted_calls": 260,
+          "extra_calls_retained_by": {
+            "mean_only": 13,
+            "shape_only": 87,
+            "either": 40,
+            "neither": 120
+          }
+        }
+      ]
+    }
+  }
+}
