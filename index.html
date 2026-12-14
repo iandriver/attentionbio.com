@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Attention Bio</title>
-<meta name="description" content="Attention Bio: computational biology and agentic bioinformatics consulting by Ian Driver, PhD.">
+<meta name="description" content="Attention Bio: machine-learning models for disease perturbations and agentic bioinformatics, by Ian Driver, PhD.">
 <link rel="canonical" href="https://attentionbio.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -83,6 +83,7 @@ h3{font-weight:500;font-size:21px;line-height:1.2}
 .tl li:first-child::before{background:var(--rose)}
 .tl .yr{font-size:14px;color:var(--soft);white-space:nowrap}
 .tl .role{font-weight:500}
+.tl .what{font-size:14px;color:var(--soft);margin-top:2px;max-width:52ch}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:16px;margin-top:28px}
 .facts div{border-top:1px solid var(--line);padding-top:12px}
 .facts strong{display:block;font:300 clamp(28px,3vw,38px)/1.1 "Inter Tight",sans-serif;color:var(--ink)}
@@ -105,7 +106,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <ul>
       <li><a href="#services">Services</a></li>
       <li><a href="#work">Work</a></li>
-      <li><a href="#writing">Writing</a></li>
+      <li><a href="#blog">Blog</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -117,7 +118,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <div class="hero-top">
       <h1>Prediction and agentic bioinformatics for biotech teams</h1>
       <div>
-        <p class="pitch">Attention Bio is the consultancy of <b>Ian Driver, PhD</b>. I build models that predict how cells respond, and agent workflows that run analyses reproducibly and keep a record of what was tried.</p>
+        <p class="pitch">Attention Bio is the consultancy of <b>Ian Driver, PhD</b>. I build machine-learning models on disease perturbation data, and agent workflows that run analyses reproducibly and keep a record of what was tried.</p>
         <div class="cta">
           <a class="btn main" href="#contact">Start a project</a>
           <a class="btn" href="#work">See the work</a>
@@ -138,7 +139,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <div class="grid services">
       <div class="svc">
         <svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="12" cy="40" r="5" fill="#8f7aa8"/><circle cx="40" cy="12" r="7" fill="#ff8fa3"/><path d="M15 36 Q20 14 34 14" stroke="#ff8fa3" stroke-width="3" fill="none"/></svg>
-        <div><h3>Perturbation response prediction</h3><p>Models that forecast how cells shift after a knockout or drug, scored against held-out perturbations and simple baselines so you know when they beat the mean.</p></div>
+        <div><h3>ML models for disease perturbations</h3><p>Models trained on CRISPR knockout, overexpression and knockdown screens, in cells or in animals, that link each gene change to the disease readouts you care about. Features stay readable to a biologist, and every model is scored on held-out perturbations against simple baselines.</p></div>
       </div>
       <div class="svc">
         <svg viewBox="0 0 52 52" aria-hidden="true"><rect x="6" y="8" width="18" height="14" rx="3" fill="#8f7aa8"/><rect x="28" y="30" width="18" height="14" rx="3" fill="#ff8fa3"/><path d="M15 22 V37 H28" stroke="#c9bccd" stroke-width="2.5" fill="none"/></svg>
@@ -158,7 +159,26 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
 <section class="band" id="work">
   <div class="wrap">
-    <h2>Open-source work</h2>
+    <h2>Selected work</h2>
+    <article class="proj feature">
+      <div>
+        <span class="tag">In vivo perturbation screens · Gordian Biotechnology</span>
+        <h3>Screening hundreds of gene targets inside one animal</h3>
+        <p>At Gordian I led the computational side of an in vivo mosaic screening platform. A pooled AAV library perturbs hundreds of genes across millions of cells in a living animal, and single-cell sequencing reads out each perturbation's effect on disease. The platform works across species, from mice to horses.</p>
+        <div class="facts">
+          <div><strong>200+</strong><span>genes knocked out in one lung fibrosis screen</span></div>
+          <div><strong>1,000+</strong><span>single-cell experiments through the pipelines I built</span></div>
+        </div>
+        <span class="link">Sontake et al., bioRxiv 2026 · talk at Data Driven Pharma West, 2025</span>
+      </div>
+      <ul class="steps">
+        <li><b>Model</b>Regression features trained on animals with measured disease severity, so each knockout gets a predicted effect on outcomes like lung function</li>
+        <li><b>Select</b>Fibrosis hits chosen for anti-fibrotic effect without added inflammation</li>
+        <li><b>Validate</b>Hits reproduced in human precision-cut lung slices, and Tgfbr1 knockdown improved lung function in vivo</li>
+        <li><b>Extend</b>An osteoarthritis gene therapy candidate from a horse screen moved into IND-enabling work</li>
+      </ul>
+    </article>
+    <h3 style="margin-top:48px;font-weight:300;font-size:clamp(24px,2.6vw,32px)">Open source</h3>
     <article class="proj feature">
       <div>
         <span class="tag">Data for agents</span>
@@ -193,14 +213,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   </div>
 </section>
 
-<section class="band alt" id="writing">
+<section class="band alt" id="blog">
   <div class="wrap">
-    <h2>Writing</h2>
+    <h2>Blog</h2>
     <ul class="posts">
-      <li><div><h3>Which local scores predicted the Virtual Cell Challenge leaderboard</h3><p>How I tested whether my own scoring setups ranked submissions the way the live leaderboard did, and which ideas didn't survive.</p></div><span class="st">Coming soon</span></li>
-      <li><div><h3>What hosted decision models can already decide in biology</h3><p>A few thousand biology questions put to several hosted models, and what it took to make their answers more reliable.</p></div><span class="st">Coming soon</span></li>
+      <li><a href="blog/virtual-cell-challenge-2026.html"><h3>Virtual Cell Challenge 2026: leaderboard gains and the cell-line gap</h3><p>What the 2026 Virtual Cell Challenge leaderboard rewarded, why the top models missed most cell-line differences, and an experiment-budget test for next year.</p></a><span class="st live">Dec 2026</span></li>
+      <li><div><h3>Testing hosted decision models on biology questions</h3><p>A few thousand biology questions put to several hosted models, and what it took to make their answers more reliable.</p></div><span class="st">Coming soon</span></li>
       <li><div><h3>Choosing a cell-type annotator: accuracy ties, cost doesn't</h3><p>Eleven annotation methods run on a laptop. The best ones land close together on accuracy and far apart on run time.</p></div><span class="st">Coming soon</span></li>
-      <li><div><h3>Agents rewrote STAR in Rust. What I make of it</h3><p>Notes on OpenAI's field report on agent-assisted scientific software, which features the rustar-aligner port.</p></div><span class="st">Coming soon</span></li>
+      <li><div><h3>Agents rewrote STAR in Rust: notes on OpenAI's field report</h3><p>Notes on OpenAI's field report on agent-assisted scientific software, which features the rustar-aligner port.</p></div><span class="st">Coming soon</span></li>
     </ul>
   </div>
 </section>
@@ -209,20 +229,23 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   <div class="wrap about">
     <div>
       <h2>From the bench to the cluster</h2>
-      <p>I trained as a stem-cell biologist and moved into computation to answer questions the bench couldn't. Most recently I led bioinformatics at Gordian Biotechnology, building the analysis behind in vivo perturbation screens. Now I work with a small number of teams at a time.</p>
+      <p>I trained as a stem-cell biologist, first at the bench at GE Global Research and in a PhD at Columbia, then moved into computation at UCSF, where I built some of the early single-cell RNA-seq analyses for lung regeneration and fibrosis.</p>
+      <p>At Amgen I led computational biology for the Alzheimer's TREM2 program and worked on oncology and immunology projects. At Gordian I spent seven years building the bioinformatics behind in vivo perturbation screens. Since mid-2026 I've been consulting on AI for biology, including a Rust rebuild of the STAR aligner written with coding agents, which became a case study in a multi-institution field report on agentic AI in scientific computing.</p>
+      <p>I now work with a small number of teams at a time.</p>
       <div class="facts">
-        <div><strong>7 years</strong><span>leading bioinformatics at Gordian</span></div>
+        <div><strong>10+ years</strong><span>computational biology in biotech</span></div>
         <div><strong>2 patents</strong><span>TREM2 and LILRB1/2</span></div>
-        <div><strong>3 journals</strong><span>Nature Cell Biology, Cell Stem Cell, Science Translational Medicine</span></div>
+        <div><strong>18 papers</strong><span>including Science, Nature Cell Biology, Cell Stem Cell and Science Translational Medicine</span></div>
       </div>
     </div>
     <ol class="tl">
-      <li><div class="yr">2026 –</div><div class="role">Founder, Attention Bio</div></li>
-      <li><div class="yr">2019 – 2026</div><div class="role">Head of Bioinformatics, Gordian Biotechnology</div></li>
-      <li><div class="yr">Before 2019</div><div class="role">Scientist, Computational Biology, Amgen</div></li>
-      <li><div class="yr">Postdoc</div><div class="role">University of California, San Francisco</div></li>
-      <li><div class="yr">PhD</div><div class="role">Columbia University</div></li>
-      <li><div class="yr">SB</div><div class="role">Chemical Engineering and Biology, MIT</div></li>
+      <li><div class="yr">2026 –</div><div class="role">Founder, Attention Bio</div><div class="what">ML for disease perturbations and agentic bioinformatics</div></li>
+      <li><div class="yr">2019 – 2026</div><div class="role">Head of Bioinformatics, Gordian Biotechnology</div><div class="what">In vivo screen design and analysis, ML linking expression signatures to disease phenotypes, single-cell and multi-omics pipelines, LLM tools for target selection</div></li>
+      <li><div class="yr">2017 – 2019</div><div class="role">Scientist, Computational Biology, Amgen</div><div class="what">Single-cell and functional genomics for TREM2, oncology and immunology; company-wide NGS pipelines; two patents</div></li>
+      <li><div class="yr">2014 – 2017</div><div class="role">Postdoctoral Fellow, UCSF</div><div class="what">Single-cell RNA-seq methods for lung injury, regeneration and fibrosis; NIH Lung Repair Consortium young investigator</div></li>
+      <li><div class="yr">2007 – 2013</div><div class="role">PhD, Columbia University</div><div class="what">Intestinal stem cell specification in Drosophila</div></li>
+      <li><div class="yr">2005 – 2007</div><div class="role">Cell Biologist, GE Global Research</div><div class="what">Human embryonic stem cell culture and directed differentiation</div></li>
+      <li><div class="yr">2005</div><div class="role">SB, Chemical Engineering and Biology, MIT</div></li>
     </ol>
   </div>
 </section>
