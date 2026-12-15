@@ -1,0 +1,15 @@
+{% assign p = include.p %}
+    <article class="proj feature">
+      <div>
+        <span class="tag">{{ p.tag }}</span>
+        <h3>{{ p.name }}</h3>
+        {{ p.text | markdownify }}
+        {% if p.facts %}<div class="facts">
+          {% for f in p.facts %}<div><strong>{{ f.number }}</strong><span>{{ f.label }}</span></div>{% endfor %}
+        </div>{% endif %}
+        <div class="links">{% for l in p.links %}{% if l.url %}<a class="link" href="{{ l.url }}">{{ l.text }}</a>{% else %}<span class="link">{{ l.text }}</span>{% endif %}{% endfor %}</div>
+      </div>
+      <ul class="steps">
+        {% for st in p.steps %}<li><b>{{ st.label }}</b>{{ st.text | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>{% endfor %}
+      </ul>
+    </article>
