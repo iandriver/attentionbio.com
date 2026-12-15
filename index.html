@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Attention Bio</title>
 <meta name="description" content="Attention Bio: machine-learning models for disease perturbations and agentic bioinformatics, by Ian Driver, PhD.">
@@ -17,25 +18,25 @@
    LAYOUT laptop: title and pitch across the top, attention map full width beneath; phone: title, map, pitch */
 :root{color-scheme:dark;--bg:#1a0f1f;--bg2:#24152b;--ink:#f6f1f7;--soft:#c9bccd;--rose:#ff8fa3;--dusk:#8f7aa8;--line:#3a2742}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+html{scroll-behavior:smooth;font-size:clamp(16px,0.5vw + 11px,20px);-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:1rem/1.6 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
 a{color:inherit}
-.wrap{max-width:1240px;margin:0 auto}
+.wrap{max-width:78rem;margin:0 auto}
 .band{padding-block:clamp(36px,5vw,80px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding-block:14px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.brand{font:500 18px/1 "Inter Tight",sans-serif;letter-spacing:-.01em;text-decoration:none;display:flex;align-items:center;gap:10px}
-.brand i{width:18px;height:18px;border-radius:50%;background:radial-gradient(circle at 35% 35%,var(--rose),#c9566c);display:inline-block}
-nav ul{display:flex;gap:clamp(14px,2.4vw,28px);list-style:none;margin:0;padding:0;font-size:15px;color:var(--soft)}
+.brand{font:500 1.12rem/1 "Inter Tight",sans-serif;letter-spacing:-.01em;text-decoration:none;display:flex;align-items:center;gap:10px}
+.brand .logo{width:2.1rem;height:1.6rem;flex:none}
+nav ul{display:flex;gap:clamp(14px,2.4vw,28px);list-style:none;margin:0;padding:0;font-size:0.938rem;color:var(--soft)}
 nav ul a{text-decoration:none}
 nav ul a:hover,nav ul a:focus-visible{color:var(--ink)}
 h1,h2,h3{font-family:"Inter Tight",sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0}
 h1{font-weight:300;font-size:clamp(40px,6.4vw,84px);max-width:15ch}
 h2{font-weight:300;font-size:clamp(32px,4vw,52px);max-width:22ch}
-h3{font-weight:500;font-size:21px;line-height:1.2}
+h3{font-weight:500;font-size:1.31rem;line-height:1.2}
 .hero-top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:end}
-.pitch{color:var(--soft);font-size:18px;max-width:46ch;margin:0}
+.pitch{color:var(--soft);font-size:1.12rem;max-width:48ch;margin:0}
 .pitch b{color:var(--ink);font-weight:500}
 .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;font-weight:500;text-decoration:none;border:1px solid var(--line)}
@@ -43,11 +44,11 @@ h3{font-weight:500;font-size:21px;line-height:1.2}
 .btn:hover{filter:brightness(1.08)}
 .fig{position:relative;height:clamp(260px,34vw,400px);margin-top:clamp(28px,4vw,48px)}
 .fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-.fig text{font:500 14px Inter,sans-serif;paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.fig text{font:500 0.875rem Inter,sans-serif;paint-order:stroke;stroke:var(--bg);stroke-width:4px}
 .tok{cursor:pointer}
 .tok:focus{outline:none}
 .tok:focus-visible rect{stroke:var(--ink);stroke-width:2}
-.figcap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--soft);font-size:14px;margin-top:10px}
+.figcap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--soft);font-size:0.875rem;margin-top:10px}
 .figcap b{color:var(--rose);font-weight:500}
 .grid{display:grid;gap:clamp(16px,2vw,24px)}
 .services{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:36px}
@@ -56,9 +57,9 @@ h3{font-weight:500;font-size:21px;line-height:1.2}
 .svc svg{width:52px;height:52px}
 .projects{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:36px}
 .proj{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:6px}
-.proj .tag{font-size:13px;color:var(--rose)}
-.proj ul{margin:10px 0 0;padding-left:18px;color:var(--soft);font-size:15px}
-.proj .link{margin-top:auto;padding-top:14px;font-size:14px;color:var(--dusk)}
+.proj .tag{font-size:0.812rem;color:var(--rose)}
+.proj ul{margin:10px 0 0;padding-left:18px;color:var(--soft);font-size:0.938rem}
+.proj .link{margin-top:auto;padding-top:14px;font-size:0.875rem;color:var(--dusk)}
 .feature{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);margin-top:36px;padding:clamp(22px,3vw,36px)}
 .feature h3{font:300 clamp(30px,3.4vw,44px)/1.05 "Inter Tight",sans-serif;margin-top:6px}
 .steps{list-style:none;margin:0;padding:0;display:grid;gap:12px}
@@ -71,7 +72,7 @@ h3{font-weight:500;font-size:21px;line-height:1.2}
 .posts a{color:var(--ink);text-decoration:none}
 .posts a:hover h3,.posts a:focus-visible h3{color:var(--rose)}
 .posts p{color:var(--soft);margin:6px 0 0;max-width:62ch}
-.posts .st{font-size:14px;color:var(--soft);text-align:right;white-space:nowrap}
+.posts .st{font-size:0.875rem;color:var(--soft);text-align:right;white-space:nowrap}
 .posts .st.live{color:var(--rose)}
 @media(max-width:600px){.posts li{grid-template-columns:minmax(0,1fr)}.posts .st{text-align:left}}
 .alt{background:var(--bg2)}
@@ -81,20 +82,20 @@ h3{font-weight:500;font-size:21px;line-height:1.2}
 .tl li{position:relative;padding:0 0 22px 24px}
 .tl li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--dusk)}
 .tl li:first-child::before{background:var(--rose)}
-.tl .yr{font-size:14px;color:var(--soft);white-space:nowrap}
+.tl .yr{font-size:0.875rem;color:var(--soft);white-space:nowrap}
 .tl .role{font-weight:500}
-.tl .what{font-size:14px;color:var(--soft);margin-top:2px;max-width:52ch}
+.tl .what{font-size:0.875rem;color:var(--soft);margin-top:2px;max-width:52ch}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:16px;margin-top:28px}
 .facts div{border-top:1px solid var(--line);padding-top:12px}
 .facts strong{display:block;font:300 clamp(28px,3vw,38px)/1.1 "Inter Tight",sans-serif;color:var(--ink)}
-.facts span{font-size:14px;color:var(--soft)}
+.facts span{font-size:0.875rem;color:var(--soft)}
 .contact{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;align-items:end}
 .mail{font:300 clamp(26px,3.6vw,44px)/1.1 "Inter Tight",sans-serif;color:var(--rose);text-decoration:none;overflow-wrap:anywhere}
 .mail:hover{text-decoration:underline}
-footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px;padding-block:24px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:0.875rem;padding-block:24px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 @media(max-width:900px){.projects{grid-template-columns:repeat(2,minmax(0,1fr))}.about,.contact,.hero-top{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.services,.projects{grid-template-columns:minmax(0,1fr)}nav ul{font-size:14px;gap:14px}.hero .pitch{order:2}}
+@media(max-width:600px){.services,.projects{grid-template-columns:minmax(0,1fr)}nav ul{font-size:0.875rem;gap:14px}.hero .pitch{order:2}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.arc{transition:none!important}}
 </style>
 </head>
@@ -102,7 +103,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
 <nav>
   <div class="wrap">
-    <a class="brand" href="#top"><i aria-hidden="true"></i>Attention Bio</a>
+    <a class="brand" href="#top"><svg class="logo" viewBox="0 0 128 96" aria-hidden="true"><polyline points="4,31.6 8,36.0 12,42.4 16,49.9 20,57.0 24,62.6 28,65.6 32,65.6 36,62.6 40,57.0 44,49.9 48,42.4 52,36.0 56,31.6 60,30.0 64,31.6 68,36.0 72,42.4 76,49.9 80,57.0 84,62.6 88,65.6 92,65.6 96,62.6 100,57.0 104,49.9 108,42.4 112,36.0 116,31.6 120,30.0 124,31.6" fill="none" stroke="#8f7aa8" stroke-width="6.3" stroke-linecap="round" stroke-linejoin="round"/><polyline points="4,41.8 8,35.8 12,30.4 16,25.7 20,22.0 24,19.5 28,18.2 32,18.2 36,19.5 40,22.0 44,25.7 48,30.4 52,35.8 56,41.8 60,48.0 64,54.2 68,60.2 72,65.6 76,70.3 80,74.0 84,76.5 88,77.8 92,77.8 96,76.5 100,74.0 104,70.3 108,65.6 112,60.2 116,54.2 120,48.0 124,41.8" fill="none" stroke="#ff8fa3" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>Attention Bio</a>
     <ul>
       <li><a href="#services">Services</a></li>
       <li><a href="#work">Work</a></li>
@@ -210,7 +211,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         <li><b>Checked outside</b>3rd of 17 on accuracy in Open Problems' label-projection leaderboard</li>
       </ul>
     </article>
-    <p class="pitch" style="margin-top:20px;font-size:15px">More tools, including a shared memory for research agents, will be released here as they are ready.</p>
+    <p class="pitch" style="margin-top:20px;font-size:0.938rem">More tools, including a shared memory for research agents, will be released here as they are ready.</p>
   </div>
 </section>
 
@@ -259,7 +260,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     </div>
     <div>
       <a class="mail" href="mailto:ian@attentionbio.com">ian@attentionbio.com</a>
-      <p class="pitch" style="margin-top:8px;font-size:15px">Based in Michigan, working with teams anywhere.</p>
+      <p class="pitch" style="margin-top:8px;font-size:0.938rem">Based in Michigan, working with teams anywhere.</p>
     </div>
   </div>
 </section>
