@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }} · Attention Bio</title>
+<meta name="description" content="{{ page.description | default: page.summary }}">
+<link rel="canonical" href="https://attentionbio.com{{ page.url }}">
+<meta property="og:title" content="{{ page.title }}">
+<meta property="og:description" content="{{ page.description | default: page.summary }}">
+<meta property="og:type" content="article">
+{% if page.image %}<meta property="og:image" content="https://attentionbio.com{{ page.image }}">{% endif %}
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#1a0f1f;--bg2:#24152b;--ink:#f6f1f7;--soft:#c9bccd;--rose:#ff8fa3;--dusk:#8f7aa8;--line:#3a2742}
+/* type scales with the window: 17px on phones, up to 22px on wide screens */
+html{font-size:clamp(17px,0.55vw + 12px,22px);-webkit-text-size-adjust:100%}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.7 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--rose);text-underline-offset:2px}
+h1,h2{font-family:"Inter Tight",sans-serif;letter-spacing:-.02em;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-weight:300;font-size:clamp(2rem,1.2rem + 2.6vw,3.6rem);margin-top:2rem}
+h2{font-weight:500;font-size:clamp(1.3rem,1rem + .8vw,1.75rem);margin-top:2.2em}
+.top{border-bottom:1px solid var(--line);padding:.8rem max(5vw,1rem)}
+.top a{color:var(--ink);text-decoration:none;font:500 1rem "Inter Tight",sans-serif;display:inline-flex;align-items:center;gap:.6rem}
+.top .logo{width:1.9rem;height:1.45rem;flex:none}
+/* reading column ~70 characters wide at any size */
+article{max-width:calc(70ch + 2 * max(5vw,1rem));margin:0 auto;padding:0 max(5vw,1rem) 4rem}
+.deck{font-size:1.2rem;line-height:1.5;color:var(--soft);margin:1rem 0 0}
+.meta{color:var(--soft);font-size:.85rem;margin:1.1rem 0 .5rem;padding-bottom:1.3rem;border-bottom:1px solid var(--line)}
+p{margin:1em 0}
+/* figures break out of the text column on wide screens */
+figure{margin:2rem 0;width:min(1100px,92vw);position:relative;left:50%;transform:translateX(-50%)}
+figure img{display:block;width:100%;height:auto;background:#fbf9f6;border-radius:10px;padding:clamp(6px,1vw,14px)}
+figure a{display:block;cursor:zoom-in}
+figcaption{font-size:.85rem;color:var(--soft);margin:.7rem auto 0;max-width:70ch;line-height:1.55}
+.tablewrap{overflow-x:auto;margin:1.5rem 0}
+table{width:100%;border-collapse:collapse;font-size:.9rem;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line)}
+th{font-weight:600;color:var(--soft);font-size:.78rem;text-transform:uppercase;letter-spacing:.04em}
+td+td,th+th{text-align:right}
+code{font-size:.9em;background:var(--bg2);padding:1px 5px;border-radius:4px}
+ol{padding-left:1.4em;font-size:.9rem;color:var(--soft)}
+ol li{margin:.4em 0}
+.end{border-top:1px solid var(--line);margin-top:3rem;padding-top:1.3rem;color:var(--soft);font-size:.9rem}
+@media (max-width:640px){figure{width:calc(100vw - 1.2rem)}table{font-size:.8rem}}
+
+figure img{cursor:zoom-in}
+</style>
+</head>
+<body>
+<div class="top"><a href="/">{% include logo.html %}Attention Bio</a></div>
+<article>
+<h1>{{ page.title }}</h1>
+{% if page.deck %}<p class="deck">{{ page.deck }}</p>{% endif %}
+<p class="meta">{{ page.author | default: "Ian Driver" }} · {{ page.date | date: "%B %Y" }}{% if page.read_time %} · {{ page.read_time }}{% endif %}</p>
+{{ content }}
+<p class="end">Attention Bio helps teams build and evaluate prediction models for cell biology. <a href="mailto:ian@attentionbio.com">ian@attentionbio.com</a></p>
+</article>
+</body>
+</html>

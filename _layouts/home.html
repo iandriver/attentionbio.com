@@ -1,0 +1,244 @@
+{% assign h = site.data.home %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{ site.title }}</title>
+<meta name="description" content="{{ site.description }}">
+<link rel="canonical" href="https://attentionbio.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a one-person consultancy pitching to biotech science and data leads
+   IDEA a transformer's attention map, drawn over genes instead of words
+   PICTURE full-width arcs from one gene token to the others, weight = thickness; click a gene to make it the query
+   COLOUR plum-black ground, white ink, rose for attention, dusk for quiet marks
+   TYPE Inter Tight 300 display + Inter text
+   LAYOUT laptop: title and pitch across the top, attention map full width beneath; phone: title, map, pitch */
+:root{color-scheme:dark;--bg:#1a0f1f;--bg2:#24152b;--ink:#f6f1f7;--soft:#c9bccd;--rose:#ff8fa3;--dusk:#8f7aa8;--line:#3a2742}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;font-size:clamp(16px,0.5vw + 11px,20px);-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:1rem/1.6 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+a{color:inherit}
+.wrap{max-width:78rem;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,80px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding-block:14px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{font:500 1.12rem/1 "Inter Tight",sans-serif;letter-spacing:-.01em;text-decoration:none;display:flex;align-items:center;gap:10px}
+.brand .logo{width:2.1rem;height:1.6rem;flex:none}
+nav ul{display:flex;gap:clamp(14px,2.4vw,28px);list-style:none;margin:0;padding:0;font-size:0.938rem;color:var(--soft)}
+nav ul a{text-decoration:none}
+nav ul a:hover,nav ul a:focus-visible{color:var(--ink)}
+h1,h2,h3{font-family:"Inter Tight",sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0}
+h1{font-weight:300;font-size:clamp(40px,6.4vw,84px);max-width:15ch}
+h2{font-weight:300;font-size:clamp(32px,4vw,52px);max-width:22ch}
+h3{font-weight:500;font-size:1.31rem;line-height:1.2}
+.hero-top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:end}
+.pitch{color:var(--soft);font-size:1.12rem;max-width:48ch;margin:0}
+.pitch b{color:var(--ink);font-weight:500}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;font-weight:500;text-decoration:none;border:1px solid var(--line)}
+.btn.main{background:var(--rose);color:#2a0d16;border-color:var(--rose)}
+.btn:hover{filter:brightness(1.08)}
+.fig{position:relative;height:clamp(260px,34vw,400px);margin-top:clamp(28px,4vw,48px)}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.fig text{font:500 0.875rem Inter,sans-serif;paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.tok{cursor:pointer}
+.tok:focus{outline:none}
+.tok:focus-visible rect{stroke:var(--ink);stroke-width:2}
+.figcap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--soft);font-size:0.875rem;margin-top:10px}
+.figcap b{color:var(--rose);font-weight:500}
+.grid{display:grid;gap:clamp(16px,2vw,24px)}
+.services{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:36px}
+.svc{border-top:1px solid var(--line);padding-top:20px;display:grid;grid-template-columns:52px minmax(0,1fr);gap:16px}
+.svc p,.proj p{color:var(--soft);margin:8px 0 0}
+.svc svg{width:52px;height:52px}
+.projects{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:36px}
+.proj{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:6px}
+.proj .tag{font-size:0.812rem;color:var(--rose)}
+.proj ul{margin:10px 0 0;padding-left:18px;color:var(--soft);font-size:0.938rem}
+.proj .link{margin-top:auto;padding-top:14px;font-size:0.875rem;color:var(--dusk)}
+.feature{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);margin-top:36px;padding:clamp(22px,3vw,36px)}
+.feature h3{font:300 clamp(30px,3.4vw,44px)/1.05 "Inter Tight",sans-serif;margin-top:6px}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.steps li{border-left:3px solid var(--rose);padding:4px 0 4px 16px;color:var(--soft)}
+.steps b{display:block;color:var(--ink);font-weight:500}
+@media(max-width:700px){.feature{grid-template-columns:minmax(0,1fr)}}
+.posts{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:0}
+.posts li{border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) 9em;gap:20px;padding:22px 0;align-items:baseline}
+.posts li:last-child{border-bottom:1px solid var(--line)}
+.posts a{color:var(--ink);text-decoration:none}
+.posts a:hover h3,.posts a:focus-visible h3{color:var(--rose)}
+.posts p{color:var(--soft);margin:6px 0 0;max-width:62ch}
+.posts .st{font-size:0.875rem;color:var(--soft);text-align:right;white-space:nowrap}
+.posts .st.live{color:var(--rose)}
+@media(max-width:600px){.posts li{grid-template-columns:minmax(0,1fr)}.posts .st{text-align:left}}
+.alt{background:var(--bg2)}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:start}
+.about p{color:var(--soft);margin:16px 0 0}
+.tl{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 22px 24px}
+.tl li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--dusk)}
+.tl li:first-child::before{background:var(--rose)}
+.tl .yr{font-size:0.875rem;color:var(--soft);white-space:nowrap}
+.tl .role{font-weight:500}
+.tl .what{font-size:0.875rem;color:var(--soft);margin-top:2px;max-width:52ch}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:16px;margin-top:28px}
+.facts div{border-top:1px solid var(--line);padding-top:12px}
+.facts strong{display:block;font:300 clamp(28px,3vw,38px)/1.1 "Inter Tight",sans-serif;color:var(--ink)}
+.facts span{font-size:0.875rem;color:var(--soft)}
+.contact{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;align-items:end}
+.mail{font:300 clamp(26px,3.6vw,44px)/1.1 "Inter Tight",sans-serif;color:var(--rose);text-decoration:none;overflow-wrap:anywhere}
+.mail:hover{text-decoration:underline}
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:0.875rem;padding-block:24px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:900px){.projects{grid-template-columns:repeat(2,minmax(0,1fr))}.about,.contact,.hero-top{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.services,.projects{grid-template-columns:minmax(0,1fr)}nav ul{font-size:0.875rem;gap:14px}.hero .pitch{order:2}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.arc{transition:none!important}}
+.pitch p{margin:0}.pitch p+p{margin-top:.8em}.svc p{margin:8px 0 0}.subhead{margin-top:48px;font-weight:300;font-size:clamp(24px,2.6vw,32px)}.more{margin-top:20px;font-size:0.938rem}.proj+.proj{margin-top:20px}.proj .links{margin-top:auto;padding-top:14px;display:grid;gap:4px}.proj .links .link{margin:0;padding:0}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">{% include logo.html %}Attention Bio</a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#blog">Blog</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="band hero" id="top">
+  <div class="wrap">
+    <div class="hero-top">
+      <h1>{{ h.hero.title }}</h1>
+      <div>
+        <div class="pitch">{{ h.hero.pitch | markdownify }}</div>
+        <div class="cta">
+          <a class="btn main" href="#contact">{{ h.hero.button_main }}</a>
+          <a class="btn" href="#work">{{ h.hero.button_second }}</a>
+        </div>
+      </div>
+    </div>
+    <div class="fig" id="fig" role="img" aria-label="Attention map: arcs from one gene to six others, thicker arcs for stronger attention. Select a gene to make it the query."></div>
+    <div class="figcap">
+      <span>Attention from <b id="q">TREM2</b> to the other genes. Tap any gene to make it the query.</span>
+      <span>Illustrative weights, not a fitted model.</span>
+    </div>
+  </div>
+</header>
+
+<section class="band alt" id="services">
+  <div class="wrap">
+    <h2>{{ h.services.heading }}</h2>
+    <div class="grid services">
+      {% for s in h.services.items %}
+      <div class="svc">
+        {% include service-icons.html n=forloop.index %}
+        <div><h3>{{ s.title }}</h3>{{ s.text | markdownify }}</div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band" id="work">
+  <div class="wrap">
+    <h2>{{ h.work.heading }}</h2>
+    {% for p in h.work.featured %}{% include project-card.html p=p %}{% endfor %}
+    <h3 class="subhead">{{ h.work.open_source_heading }}</h3>
+    {% for p in h.work.open_source %}{% include project-card.html p=p %}{% endfor %}
+    <div class="pitch more">{{ h.work.footnote | markdownify }}</div>
+  </div>
+</section>
+
+<section class="band alt" id="blog">
+  <div class="wrap">
+    <h2>Blog</h2>
+    <ul class="posts">
+      {% assign posts = site.pages | where: "layout", "post" | sort: "date" | reverse %}
+      {% for p in posts %}{% unless p.draft %}
+      <li><a href="{{ p.url | relative_url }}"><h3>{{ p.title }}</h3><p>{{ p.summary }}</p></a><span class="st live">{{ p.date | date: "%b %Y" }}</span></li>
+      {% endunless %}{% endfor %}
+      {% for u in h.blog.coming_soon %}
+      <li><div><h3>{{ u.title }}</h3><p>{{ u.summary }}</p></div><span class="st">Coming soon</span></li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="about">
+  <div class="wrap about">
+    <div>
+      <h2>{{ h.about.heading }}</h2>
+      {{ h.about.text | markdownify }}
+      <div class="facts">
+        {% for f in h.about.facts %}<div><strong>{{ f.number }}</strong><span>{{ f.label }}</span></div>{% endfor %}
+      </div>
+    </div>
+    <ol class="tl">
+      {% for t in h.about.timeline %}
+      <li><div class="yr">{{ t.years }}</div><div class="role">{{ t.role }}</div>{% if t.detail %}<div class="what">{{ t.detail }}</div>{% endif %}</li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="band alt" id="contact">
+  <div class="wrap contact">
+    <div>
+      <h2>{{ h.contact.heading }}</h2>
+      <div class="pitch" style="margin-top:16px">{{ h.contact.text | markdownify }}</div>
+    </div>
+    <div>
+      <a class="mail" href="mailto:{{ h.contact.email }}">{{ h.contact.email }}</a>
+      <p class="pitch" style="margin-top:8px;font-size:0.938rem">{{ h.contact.location }}</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><span>© {{ site.time | date: "%Y" }} Attention Bio LLC</span><span>{{ h.contact.email }}</span></div>
+</footer>
+
+<script>
+{
+const genes=['TREM2','APOE','TYROBP','SPI1','CD33','PLCG2','INPP5D'];
+let s=7;const rnd=()=>(s=s*16807%2147483647)/2147483647;
+const M=genes.map((g,i)=>{const raw=genes.map((h,j)=>i===j?0.05:Math.exp(2.6*rnd()));const t=raw.reduce((a,b)=>a+b,0);return raw.map(v=>v/t)});
+let q=0;
+const fig=document.getElementById('fig');
+function draw(){
+  const W=fig.clientWidth,H=fig.clientHeight;
+  const list=W<520?genes.slice(0,5):genes;
+  if(q>=list.length)q=0;
+  const pad=W<520?34:52,base=H-34,step=(W-2*pad)/(list.length-1);
+  const x=i=>pad+i*step;
+  const w=M[q].slice(0,list.length);const tot=w.reduce((a,b)=>a+b,0);const wn=w.map(v=>v/tot);
+  const mx=Math.max(...wn);
+  let arcs='',labels='';
+  list.forEach((g,j)=>{
+    if(j===q)return;
+    const x1=x(q),x2=x(j),mid=(x1+x2)/2,h=Math.min(base-24,Math.abs(x2-x1)*0.55+30);
+    const k=wn[j]/mx;
+    arcs+=`<path class="arc" d="M${x1} ${base-18} Q${mid} ${base-18-h*2} ${x2} ${base-18}" fill="none" stroke="var(--rose)" stroke-linecap="round" stroke-width="${(1+k*9).toFixed(1)}" opacity="${(0.25+k*0.75).toFixed(2)}" style="transition:all .4s"/>`;
+    if(k>0.55)labels+=`<text x="${mid}" y="${base-18-h-10}" text-anchor="middle" fill="var(--ink)">${wn[j].toFixed(2)}</text>`;
+  });
+  const toks=list.map((g,j)=>{const on=j===q,tw=Math.min(step-8,g.length*9+18);return `<g class="tok" tabindex="0" role="button" aria-label="Make ${g} the query" data-i="${j}"><rect x="${x(j)-tw/2}" y="${base-14}" width="${tw}" height="30" rx="15" fill="${on?'var(--rose)':'var(--bg2)'}" stroke="${on?'var(--rose)':'var(--line)'}"/><text x="${x(j)}" y="${base+6}" text-anchor="middle" fill="${on?'#2a0d16':'var(--soft)'}" style="${on?'stroke:none':''};font-size:${W<520?12:14}px">${g}</text></g>`}).join('');
+  fig.innerHTML=`<svg>${arcs}${labels}${toks}</svg>`;
+  document.getElementById('q').textContent=list[q];
+  fig.querySelectorAll('.tok').forEach(t=>{const go=()=>{q=+t.dataset.i;draw();fig.querySelector(`.tok[data-i="${q}"]`)?.focus()};t.addEventListener('click',go);t.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}})});
+}
+const ro=new ResizeObserver(draw);ro.observe(fig);
+}
+</script>
+</body>
+</html>
