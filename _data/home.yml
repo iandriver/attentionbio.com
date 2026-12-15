@@ -1,0 +1,162 @@
+# All the words on the home page live in this file.
+# Edit the text after a colon, or the indented lines under a "|" or ">".
+# **bold** and [link text](https://example.com) work in any longer text field.
+# Keep the indentation (spaces, not tabs) exactly as it is.
+
+hero:
+  title: Prediction and agentic bioinformatics for biotech teams
+  pitch: >
+    Attention Bio is the consultancy of **Ian Driver, PhD**. I build machine-learning
+    models on disease perturbation data, and agent workflows that run analyses
+    reproducibly and keep a record of what was tried.
+  button_main: Start a project
+  button_second: See the work
+
+services:
+  heading: Four kinds of work, all built to be checked
+  # The four icons follow this order. A fifth service would show without an icon.
+  items:
+    - title: ML models for disease perturbations
+      text: >
+        Models trained on CRISPR knockout, overexpression and knockdown screens, in
+        cells or in animals, that link each gene change to the disease readouts you
+        care about. Features stay readable to a biologist, and every model is scored
+        on held-out perturbations against simple baselines.
+    - title: Agentic bioinformatics
+      text: >
+        Coding agents that run real pipelines, remember what was already tried and
+        record where each result came from. A second agent reviews the first.
+    - title: Single-cell and multi-omics pipelines
+      text: >
+        Nextflow and WDL pipelines from FASTQ to annotated cells, with aligner and QC
+        choices benchmarked on your data rather than taken on faith.
+    - title: Target and biomarker evidence
+      text: >
+        Ranked target lists that combine human genetics, expression atlases and
+        knowledge graphs, with each claim traced back to its source.
+
+work:
+  heading: Selected work
+  featured:
+    - tag: In vivo perturbation screens · Gordian Biotechnology
+      name: Screening hundreds of gene targets inside one animal
+      text: >
+        At Gordian I led the computational side of an in vivo mosaic screening
+        platform. A pooled AAV library perturbs hundreds of genes across millions of
+        cells in a living animal, and single-cell sequencing reads out each
+        perturbation's effect on disease. The platform works across species, from
+        mice to horses.
+      facts:
+        - number: "200+"
+          label: genes knocked out in one lung fibrosis screen
+        - number: "1,000+"
+          label: single-cell experiments through the pipelines I built
+      links:
+        - text: Sontake et al., bioRxiv 2026 · talk at Data Driven Pharma West, 2025
+      steps:
+        - label: Model
+          text: Regression features trained on animals with measured disease severity, so each knockout gets a predicted effect on outcomes like lung function
+        - label: Select
+          text: Fibrosis hits chosen for anti-fibrotic effect without added inflammation
+        - label: Validate
+          text: Hits reproduced in human precision-cut lung slices, and Tgfbr1 knockdown improved lung function in vivo
+        - label: Extend
+          text: An osteoarthritis gene therapy candidate from a horse screen moved into IND-enabling work
+  open_source_heading: Open source
+  open_source:
+    - tag: Data for agents
+      name: BioInlet
+      text: >
+        Find public RNA datasets by asking your agent for the tissue, disease or
+        measurement you need, then follow each answer back to the original samples
+        and papers. Run the catalog on your own computer, or use the hosted service
+        with a free key.
+      facts:
+        - number: MCP
+          label: for Claude, Codex and other agent clients
+        - number: Local or hosted
+          label: free download or api.bioinlet.com
+      links:
+        - text: bioinlet.com
+          url: https://bioinlet.com
+        - text: "Source: github.com/iandriver/xenophora · MIT license"
+          url: https://github.com/iandriver/xenophora
+      steps:
+        - label: Find
+          text: studies by tissue, disease, assay and whether the files exist
+        - label: Check
+          text: the evidence behind each specimen label and which runs have FASTQ links
+        - label: Search
+          text: expression by cell type, or find matched whole-cell and nucleus libraries
+        - label: Export
+          text: a cohort with its file manifest and download commands
+    - tag: Cell-type annotation
+      name: actinn-jax
+      text: >
+        A JAX rewrite of the ACTINN classifier with saved references and chunked
+        prediction. A saved reference labelled 524,699 cells in 31 seconds on a laptop.
+      links:
+        - text: github.com/iandriver/actinn-jax · MIT license
+          url: https://github.com/iandriver/actinn-jax
+      steps:
+        - label: Benchmarked
+          text: against ten other methods for accuracy, time and memory, in [actinn-jax-benchmark](https://github.com/iandriver/actinn-jax-benchmark)
+        - label: Checked outside
+          text: 3rd of 17 on accuracy in Open Problems' label-projection leaderboard
+  footnote: More tools, including a shared memory for research agents, will be released here as they are ready.
+
+blog:
+  # Published posts are listed automatically from the blog folder.
+  # These show underneath as "Coming soon" with no link.
+  coming_soon:
+    - title: Testing hosted decision models on biology questions
+      summary: A few thousand biology questions put to several hosted models, and what it took to make their answers more reliable.
+    - title: "Choosing a cell-type annotator: accuracy ties, cost doesn't"
+      summary: Eleven annotation methods run on a laptop. The best ones land close together on accuracy and far apart on run time.
+    - title: "Agents rewrote STAR in Rust: notes on OpenAI's field report"
+      summary: Notes on OpenAI's field report on agent-assisted scientific software, which features the rustar-aligner port.
+
+about:
+  heading: From the bench to the cluster
+  text: |
+    I trained as a stem-cell biologist, first at the bench at GE Global Research and in a PhD at Columbia, then moved into computation at UCSF, where I built some of the early single-cell RNA-seq analyses for lung regeneration and fibrosis.
+
+    At Amgen I led computational biology for the Alzheimer's TREM2 program and worked on oncology and immunology projects. At Gordian I spent seven years building the bioinformatics behind in vivo perturbation screens. Since mid-2026 I've been consulting on AI for biology, including a Rust rebuild of the STAR aligner written with coding agents, which became a case study in a multi-institution field report on agentic AI in scientific computing.
+
+    I now work with a small number of teams at a time.
+  facts:
+    - number: 10+ years
+      label: computational biology in biotech
+    - number: 2 patents
+      label: TREM2 and LILRB1/2
+    - number: 18 papers
+      label: including Science, Nature Cell Biology, Cell Stem Cell and Science Translational Medicine
+  timeline:
+    - years: 2026 –
+      role: Founder, Attention Bio
+      detail: ML for disease perturbations and agentic bioinformatics
+    - years: 2019 – 2026
+      role: Head of Bioinformatics, Gordian Biotechnology
+      detail: In vivo screen design and analysis, ML linking expression signatures to disease phenotypes, single-cell and multi-omics pipelines, LLM tools for target selection
+    - years: 2017 – 2019
+      role: Scientist, Computational Biology, Amgen
+      detail: Single-cell and functional genomics for TREM2, oncology and immunology; company-wide NGS pipelines; two patents
+    - years: 2014 – 2017
+      role: Postdoctoral Fellow, UCSF
+      detail: Single-cell RNA-seq methods for lung injury, regeneration and fibrosis; NIH Lung Repair Consortium young investigator
+    - years: 2007 – 2013
+      role: PhD, Columbia University
+      detail: Intestinal stem cell specification in Drosophila
+    - years: 2005 – 2007
+      role: Cell Biologist, GE Global Research
+      detail: Human embryonic stem cell culture and directed differentiation
+    - years: "2005"
+      role: SB, Chemical Engineering and Biology, MIT
+
+contact:
+  heading: Have data and a question?
+  text: >
+    Send a few lines about the data and the decision it should inform. I'll reply
+    within two business days with whether I can help and how I'd start.
+  email: ian@attentionbio.com
+  location: Based in Michigan, working with teams anywhere.
