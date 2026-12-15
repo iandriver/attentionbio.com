@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Virtual Cell Challenge 2026: leaderboard gains and the cell-line gap · Attention Bio</title>
 <meta name="description" content="What the 2026 Virtual Cell Challenge learned about predicting knockdowns across cell lines, and how next year could test which experiments a model would run.">
@@ -15,35 +16,41 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--bg:#1a0f1f;--bg2:#24152b;--ink:#f6f1f7;--soft:#c9bccd;--rose:#ff8fa3;--dusk:#8f7aa8;--line:#3a2742}
+/* type scales with the window: 17px on phones, up to 22px on wide screens */
+html{font-size:clamp(17px,0.55vw + 12px,22px);-webkit-text-size-adjust:100%}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.7 Inter,system-ui,sans-serif;overflow-x:clip}
 a{color:var(--rose);text-underline-offset:2px}
 h1,h2{font-family:"Inter Tight",sans-serif;letter-spacing:-.02em;line-height:1.1;margin:0;text-wrap:balance}
-h1{font-weight:300;font-size:clamp(32px,4.6vw,50px);margin-top:36px}
-h2{font-weight:500;font-size:clamp(21px,2.5vw,27px);margin-top:2.2em}
-.top{border-bottom:1px solid var(--line);padding:14px max(5vw,16px)}
-.top a{color:var(--ink);text-decoration:none;font:500 17px "Inter Tight",sans-serif;display:inline-flex;align-items:center;gap:10px}
-.top i{width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 35% 35%,var(--rose),#c9566c)}
-article{max-width:700px;margin:0 auto;padding:0 max(5vw,16px) 64px}
-.deck{font-size:20px;line-height:1.5;color:var(--soft);margin:16px 0 0}
-.meta{color:var(--soft);font-size:14px;margin:18px 0 8px;padding-bottom:22px;border-bottom:1px solid var(--line)}
+h1{font-weight:300;font-size:clamp(2rem,1.2rem + 2.6vw,3.6rem);margin-top:2rem}
+h2{font-weight:500;font-size:clamp(1.3rem,1rem + .8vw,1.75rem);margin-top:2.2em}
+.top{border-bottom:1px solid var(--line);padding:.8rem max(5vw,1rem)}
+.top a{color:var(--ink);text-decoration:none;font:500 1rem "Inter Tight",sans-serif;display:inline-flex;align-items:center;gap:.6rem}
+.top .logo{width:1.9rem;height:1.45rem;flex:none}
+/* reading column ~70 characters wide at any size */
+article{max-width:calc(70ch + 2 * max(5vw,1rem));margin:0 auto;padding:0 max(5vw,1rem) 4rem}
+.deck{font-size:1.2rem;line-height:1.5;color:var(--soft);margin:1rem 0 0}
+.meta{color:var(--soft);font-size:.85rem;margin:1.1rem 0 .5rem;padding-bottom:1.3rem;border-bottom:1px solid var(--line)}
 p{margin:1em 0}
-figure{margin:32px calc(-1 * min(130px, 8vw))}
-figure img{display:block;width:100%;height:auto;background:#fbf9f6;border-radius:10px;padding:12px}
-figcaption{font-size:14px;color:var(--soft);margin:10px min(130px, 8vw) 0;line-height:1.55}
-table{width:100%;border-collapse:collapse;margin:24px 0;font-size:15px;font-variant-numeric:tabular-nums}
-th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line)}
-th{font-weight:600;color:var(--soft);font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+/* figures break out of the text column on wide screens */
+figure{margin:2rem 0;width:min(1100px,92vw);position:relative;left:50%;transform:translateX(-50%)}
+figure img{display:block;width:100%;height:auto;background:#fbf9f6;border-radius:10px;padding:clamp(6px,1vw,14px)}
+figure a{display:block;cursor:zoom-in}
+figcaption{font-size:.85rem;color:var(--soft);margin:.7rem auto 0;max-width:70ch;line-height:1.55}
+.tablewrap{overflow-x:auto;margin:1.5rem 0}
+table{width:100%;border-collapse:collapse;font-size:.9rem;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line)}
+th{font-weight:600;color:var(--soft);font-size:.78rem;text-transform:uppercase;letter-spacing:.04em}
 td+td,th+th{text-align:right}
 code{font-size:.9em;background:var(--bg2);padding:1px 5px;border-radius:4px}
-ol{padding-left:1.4em;font-size:15px;color:var(--soft)}
+ol{padding-left:1.4em;font-size:.9rem;color:var(--soft)}
 ol li{margin:.4em 0}
-.end{border-top:1px solid var(--line);margin-top:48px;padding-top:22px;color:var(--soft);font-size:15px}
-@media (max-width:760px){figure{margin:28px 0}figcaption{margin:10px 0 0}}
+.end{border-top:1px solid var(--line);margin-top:3rem;padding-top:1.3rem;color:var(--soft);font-size:.9rem}
+@media (max-width:640px){figure{width:calc(100vw - 1.2rem)}table{font-size:.8rem}}
 </style>
 </head>
 <body>
-<div class="top"><a href="../index.html"><i aria-hidden="true"></i>Attention Bio</a></div>
+<div class="top"><a href="../index.html"><svg class="logo" viewBox="0 0 128 96" aria-hidden="true"><polyline points="4,31.6 8,36.0 12,42.4 16,49.9 20,57.0 24,62.6 28,65.6 32,65.6 36,62.6 40,57.0 44,49.9 48,42.4 52,36.0 56,31.6 60,30.0 64,31.6 68,36.0 72,42.4 76,49.9 80,57.0 84,62.6 88,65.6 92,65.6 96,62.6 100,57.0 104,49.9 108,42.4 112,36.0 116,31.6 120,30.0 124,31.6" fill="none" stroke="#8f7aa8" stroke-width="6.3" stroke-linecap="round" stroke-linejoin="round"/><polyline points="4,41.8 8,35.8 12,30.4 16,25.7 20,22.0 24,19.5 28,18.2 32,18.2 36,19.5 40,22.0 44,25.7 48,30.4 52,35.8 56,41.8 60,48.0 64,54.2 68,60.2 72,65.6 76,70.3 80,74.0 84,76.5 88,77.8 92,77.8 96,76.5 100,74.0 104,70.3 108,65.6 112,60.2 116,54.2 120,48.0 124,41.8" fill="none" stroke="#ff8fa3" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>Attention Bio</a></div>
 <article>
 <h1>Virtual Cell Challenge 2026: leaderboard gains and the cell-line gap</h1>
 <p class="deck">The leaderboard improved at recognizing knockdowns. The best entries still struggled to predict how the same knockdown would affect different cell lines.</p>
@@ -51,7 +58,7 @@ ol li{margin:.4em 0}
 <p>Of the 300 knockdowns in the 2026 Virtual Cell Challenge test set, 299 had public measurements in another cell line. K562 alone covered 277. All three winners used those kinds of measurements to estimate responses in a new line. Arc found a limit to that approach on its validation set. On significantly responding genes, the top ten predictions had cosine similarities of 0.38–0.52 to the measured responses. Using the response measured in a different line reached 0.55. <a href="https://arcinstitute.org/news/virtual-cell-challenge-2026-wrap-up">[1]</a></p>
 <h2>Teams gained on expression error while gene overlap barely moved</h2>
 <p>We followed 59 of the September 3 top 100 teams across 20 snapshots on the same validation panel. The median expression-error score (MSE, scaled so higher scores mean lower errors) rose from 0 to 0.158 by October 16. The score for matching a response to the right knockdown (PDS) rose from 0.645 to 0.733. Scores for recovering which individual genes changed stayed near zero.</p>
-<figure><img alt="The orange expression-error score leaves zero in September and reaches 0.157 by September 30. The blue knockdown-matching score rises more gradually." loading="lazy" src="virtual-cell-challenge-2026/figures/field_changes.png"/><figcaption>Figure 1. The orange line shows MSE for the same 59 teams. The median was 0 on September 12, reached 0.157 by September 30, and ended at 0.158. The heat map shows median changes among teams that switched entries over each interval.</figcaption></figure>
+<figure><a href="virtual-cell-challenge-2026/figures/field_changes.png" title="Open full-size figure"><img alt="The orange expression-error score leaves zero in September and reaches 0.157 by September 30. The blue knockdown-matching score rises more gradually." loading="lazy" src="virtual-cell-challenge-2026/figures/field_changes.png"/></a><figcaption>Figure 1. The orange line shows MSE for the same 59 teams. The median was 0 on September 12, reached 0.157 by September 30, and ended at 0.158. The heat map shows median changes among teams that switched entries over each interval.</figcaption></figure>
 <p>From September 12 to 17, 83 of 460 teams that updated gained more than 0.01 in both PDS and MSE. From October 2 to 9, 176 of 615 did. Scores stayed the same when entry IDs stayed the same. We lack dated method descriptions for most entries.</p>
 <h2>The early scorer could reward the same gene totals</h2>
 <p>MSE pools cells and compares normalized RNA levels after the knockdown. It counts errors across the measured genes, leaving out the gene that was knocked down. Squaring the errors gives large misses more weight. Suppose a downstream gene goes from 100 to 80. A prediction of 40 gets the direction right and predicts a drop three times too large. Moving the prediction to 80 fixes its size. The revised prediction gets the size of the change right as well as the direction.</p>
@@ -68,18 +75,18 @@ ol li{margin:.4em 0}
 <p>Arc also redrew synthetic cells from the same pooled expression prediction and saw the overall score move by as much as 0.004. Third and fourth place were 0.002 apart. The published results leave open how much cell generation contributed to the winning margin. <a href="https://arcinstitute.org/news/virtual-cell-challenge-2026-wrap-up">[1]</a></p>
 <h2>The top models missed most of what made each cell line respond differently</h2>
 <p>Across Arc's validation lines, the top ten entries' predicted responses had cosine similarities of 0.77–0.89 for the same knockdown. The measured responses had a similarity of 0.55. <a href="https://arcinstitute.org/news/virtual-cell-challenge-2026-wrap-up">[1]</a></p>
-<figure><img alt="Arc's validation measurements show less agreement across lines than the top models predict." loading="lazy" src="virtual-cell-challenge-2026/figures/context_gap.png"/><figcaption>Figure 2. Ranges across Arc's validation entries or comparisons. Arc estimated its replicate reference from independent samples of cells within a line. <a href="https://arcinstitute.org/news/virtual-cell-challenge-2026-wrap-up">[1]</a></figcaption></figure>
+<figure><a href="virtual-cell-challenge-2026/figures/context_gap.png" title="Open full-size figure"><img alt="Arc's validation measurements show less agreement across lines than the top models predict." loading="lazy" src="virtual-cell-challenge-2026/figures/context_gap.png"/></a><figcaption>Figure 2. Ranges across Arc's validation entries or comparisons. Arc estimated its replicate reference from independent samples of cells within a line. <a href="https://arcinstitute.org/news/virtual-cell-challenge-2026-wrap-up">[1]</a></figcaption></figure>
 <h2>A better perturbation score would give cell-line differences their own grade</h2>
 <p>Suppose a downstream gene starts at 100 in both lines. After the same knockdown, it falls to 50 in line A and stays at 100 in line B. A model predicts 75 in both.</p>
-<table aria-label="Worked example of shared response and context contrast"><thead><tr><th scope="col">Quantity</th><th scope="col">Measured</th><th scope="col">Predicted</th></tr></thead><tbody>
+<div class="tablewrap"><table aria-label="Worked example of shared response and context contrast"><thead><tr><th scope="col">Quantity</th><th scope="col">Measured</th><th scope="col">Predicted</th></tr></thead><tbody>
 <tr><th scope="row">Change in line A</th><td>−50%</td><td>−25%</td></tr>
 <tr><th scope="row">Change in line B</th><td>0%</td><td>−25%</td></tr>
 <tr><th scope="row">Average change</th><td>−25%</td><td>−25%</td></tr>
 <tr><th scope="row">Difference in change (A minus B)</th><td>−50 percentage points</td><td>0 percentage points</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>The model gets the average right. On the difference between lines, it misses by 50 percentage points and scores zero, the baseline for predicting no difference. A prediction of −50 points scores one on that contrast. The scorer also grades the two lines individually, so getting the difference right gives no guarantee that either effect size is right.</p>
 <p>We ran the scorer on two saved model variants using public Jurkat and RPE1 screens. Across 378 targets and 6,443 genes, the variants reduced shared-response RMSE from 0.180 with raw K562 transfer to 0.169 and 0.171. Predicting zero gave 0.139. On the part of the line difference that varied by knockdown, both variants increased squared error by about 10% over copying K562 into both lines. Both reduced that error on the same four targets. The variants had training overlap with these screens, and we lacked matching outcomes and predictions for a new analysis of the winners.</p>
-<figure><img alt="Both saved models reduce shared-response error relative to K562 and increase context-specific error. Both improve on 4 of 378 targets." loading="lazy" src="virtual-cell-challenge-2026/figures/full1_context_transfer.png"/><figcaption>Figure 3. Saved predictions compared with transferring the same K562 effect into both lines. Intervals come from resampling targets within the two screens.</figcaption></figure>
+<figure><a href="virtual-cell-challenge-2026/figures/full1_context_transfer.png" title="Open full-size figure"><img alt="Both saved models reduce shared-response error relative to K562 and increase context-specific error. Both improve on 4 of 378 targets." loading="lazy" src="virtual-cell-challenge-2026/figures/full1_context_transfer.png"/></a><figcaption>Figure 3. Saved predictions compared with transferring the same K562 effect into both lines. Intervals come from resampling targets within the two screens.</figcaption></figure>
 <p>Mejia and colleagues show how ordinary squared error can favor mean predictions when effects are sparse. Palla points out that the reference changes what a score means. Connell asks whether the prediction helps choose an experiment. Turbine gives a concrete case: finding knockdowns whose effects are larger in one context than another. For that test, one experimental repeat can identify candidate responses and another can check whether they reproduce. <a href="https://blog.turbine.ai/p/virtual-cell-challenge-2026-the-hard">[3]</a><a href="https://proceedings.mlr.press/v306/mejia26a.html">[4]</a><a href="https://giovannipalla.substack.com/p/virtual-cell-perturbation-metrics">[5]</a><a href="https://behindbioml.substack.com/p/the-state-of-research-on-virtual">[6]</a></p>
 <h2>Next year’s winner should know which experiments to run</h2>
 <p>Give each team a budget of 12 measurements in a new cellular background. Test how well the team predicts which knockdowns act differently across two states, such as resting and activated cells. Hani Goodarzi calls for <em>causal data worlds</em>: datasets with shared controls and overlapping perturbations across contexts and readouts. The competition could test whether a model uses that overlap to choose measurements that improve its predictions. <a href="https://www.nature.com/articles/s41592-026-03356-8">[9]</a></p>
