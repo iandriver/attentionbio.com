@@ -1,0 +1,10 @@
+# Site settings for GitHub Pages (Jekyll). You rarely need to touch this file.
+title: Attention Bio
+description: "Attention Bio: machine-learning models for disease perturbations and agentic bioinformatics, by Ian Driver, PhD."
+url: https://attentionbio.com
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+exclude:
+  - README.md
