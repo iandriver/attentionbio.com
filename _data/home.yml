@@ -41,70 +41,101 @@ work:
   heading: Selected work
   featured:
     - tag: In vivo perturbation screens · Gordian Biotechnology
-      name: Screening hundreds of gene targets inside one animal
+      name: Screening hundreds of genetic perturbations in living animals
       text: >
-        At Gordian I led the computational side of an in vivo mosaic screening
-        platform. A pooled AAV library perturbs hundreds of genes across millions of
-        cells in a living animal, and single-cell sequencing reads out each
-        perturbation's effect on disease. The platform works across species, from
-        mice to horses.
+        At Gordian I led the bioinformatics team and built sequencing and
+        perturbation-assignment pipelines for an in vivo mosaic screening
+        platform. Pooled AAV libraries deliver genetic perturbations into
+        diseased tissues, and single-cell RNA sequencing measures their
+        transcriptomic effects. The platform was demonstrated in mouse models
+        of pulmonary fibrosis and in horses with osteoarthritis.
       facts:
-        - number: "200+"
-          label: genes knocked out in one lung fibrosis screen
-        - number: "1,000+"
-          label: single-cell experiments through the pipelines I built
+        - number: "96"
+          label: genes targeted using approximately 300 CRISPR constructs
+        - number: "1.1M+"
+          label: cells recovered across 14 mice in one lung fibrosis screen
       links:
-        - text: Sontake et al., bioRxiv 2026 · talk at Data Driven Pharma West, 2025
+        - text: Sontake et al., bioRxiv preprint, 2026
+          url: https://doi.org/10.64898/2026.02.26.708253
+        - text: Ian Driver · DataDrivenPharma West, 2025
+          url: https://www.datadrivenpharma.com/past-events/ddpwest25
+        - text: Pulmonary fibrosis screening · ATS 2025 abstract
+          url: https://doi.org/10.1164/ajrccm.2025.211.Abstracts.A3323
+        - text: Osteoarthritis candidate discovery · Gordian
+          url: https://blog.gordian.bio/p/how-gordian-found-a-drug-for-osteoarthritis
       steps:
         - label: Model
-          text: Regression features trained on animals with measured disease severity, so each knockout gets a predicted effect on outcomes like lung function
+          text: >
+            Score perturbations using disease-associated molecular signatures,
+            including signatures correlated with lung function.
         - label: Select
-          text: Fibrosis hits chosen for anti-fibrotic effect without added inflammation
+          text: >
+            Prioritize targets by comparing their effects on fibrosis,
+            inflammation and tissue homeostasis.
         - label: Validate
-          text: Hits reproduced in human precision-cut lung slices, and Tgfbr1 knockdown improved lung function in vivo
+          text: >
+            Knockdown of TGFBR1, TGFBR2 and PIK3CA reduced soluble collagen
+            in human precision-cut lung slices.
         - label: Extend
-          text: An osteoarthritis gene therapy candidate from a horse screen moved into IND-enabling work
+          text: >
+            Omen 13, an osteoarthritis gene therapy candidate identified
+            through equine screening, advanced into IND-enabling studies.
+
   open_source_heading: Open source
   open_source:
     - tag: Data for agents
       name: BioInlet
       text: >
-        Find public RNA datasets by asking your agent for the tissue, disease or
-        measurement you need, then follow each answer back to the original samples
-        and papers. Run the catalog on your own computer, or use the hosted service
-        with a free key.
+        Find public human RNA sequencing datasets by asking your agent
+        for the tissue, disease or measurement you need, then trace
+        the results back to the original samples and source records.
+        Run the catalog and its MCP tools on your own computer.
       facts:
         - number: MCP
-          label: for Claude, Codex and other agent clients
-        - number: Local or hosted
-          label: free download or api.bioinlet.com
+          label: for Claude, Codex and compatible agent clients
+        - number: Local
+          label: downloadable catalog and analysis tools
       links:
         - text: bioinlet.com
           url: https://bioinlet.com
         - text: "Source: github.com/iandriver/xenophora · MIT license"
           url: https://github.com/iandriver/xenophora
+        - text: Downloadable releases
+          url: https://github.com/iandriver/xenophora/releases
       steps:
         - label: Find
-          text: studies by tissue, disease, assay and whether the files exist
+          text: studies by tissue, disease, assay and file availability
         - label: Check
-          text: the evidence behind each specimen label and which runs have FASTQ links
-        - label: Search
-          text: expression by cell type, or find matched whole-cell and nucleus libraries
+          text: specimen-label evidence and available sequencing files
+        - label: Analyze
+          text: expression data and reproducible study-level analyses
         - label: Export
           text: a cohort with its file manifest and download commands
+
     - tag: Cell-type annotation
       name: actinn-jax
       text: >
-        A JAX rewrite of the ACTINN classifier with saved references and chunked
-        prediction. A saved reference labelled 524,699 cells in 31 seconds on a laptop.
+        A JAX rewrite of the ACTINN classifier with saved references and
+        chunked prediction. In a local benchmark, a saved reference
+        labelled 524,699 cells in 31 seconds on a laptop.
       links:
         - text: github.com/iandriver/actinn-jax · MIT license
           url: https://github.com/iandriver/actinn-jax
+        - text: Accuracy and computational cost benchmark
+          url: https://github.com/iandriver/actinn-jax-benchmark/blob/main/docs/PAPER.md
+        - text: Open Problems benchmark results
+          url: https://github.com/iandriver/actinn-jax-benchmark/blob/main/docs/OPENPROBLEMS.md
       steps:
         - label: Benchmarked
-          text: against ten other methods for accuracy, time and memory, in [actinn-jax-benchmark](https://github.com/iandriver/actinn-jax-benchmark)
-        - label: Checked outside
-          text: 3rd of 17 on accuracy in Open Problems' label-projection leaderboard
+          text: >
+            Compared eleven reference-trained methods for accuracy,
+            runtime and memory on shared data splits.
+        - label: External benchmark
+          text: >
+            Achieved 83.7% mean accuracy across all six datasets
+            using the Open Problems label-projection protocol, in
+            our own evaluation against published comparator results.
+
   footnote: More tools, including a shared memory for research agents, will be released here as they are ready.
 
 blog:
@@ -123,13 +154,13 @@ about:
   text: |
     I trained as a stem-cell biologist, first at the bench at GE Global Research and in a PhD at Columbia, then moved into computation at UCSF, where I built some of the early single-cell RNA-seq analyses for lung regeneration and fibrosis.
 
-    At Amgen I led computational biology for the Alzheimer's TREM2 program and worked on oncology and immunology projects. At Gordian I spent seven years building the bioinformatics behind in vivo perturbation screens. Since mid-2026 I've been consulting on AI for biology, including a Rust rebuild of the STAR aligner written with coding agents, which became a case study in a multi-institution field report on agentic AI in scientific computing.
+    At Amgen I led computational biology for the Alzheimer's TREM2 program and worked on oncology and immunology projects. I am a co-inventor on patent families for [TREM2](https://patents.google.com/patent/US11186636B2/en) and [LILRB1/2](https://patents.google.com/patent/US12624106B2/en). At Gordian I spent seven years building the bioinformatics behind in vivo perturbation screens. Since mid-2026 I've been consulting on AI for biology, including contributions to [rustar-aligner](https://github.com/iandriver/rustar-aligner), an agent-assisted Rust reimplementation of STAR featured in a [multi-institution field report](https://doi.org/10.64898/2026.07.29.741496) on agentic AI in scientific computing.
 
     I now work with a small number of teams at a time.
   facts:
     - number: 10+ years
       label: computational biology in biotech
-    - number: 2 patents
+    - number: 2 patent families
       label: TREM2 and LILRB1/2
     - number: 18 papers
       label: including Science, Nature Cell Biology, Cell Stem Cell and Science Translational Medicine
@@ -142,7 +173,7 @@ about:
       detail: In vivo screen design and analysis, ML linking expression signatures to disease phenotypes, single-cell and multi-omics pipelines, LLM tools for target selection
     - years: 2017 – 2019
       role: Scientist, Computational Biology, Amgen
-      detail: Single-cell and functional genomics for TREM2, oncology and immunology; company-wide NGS pipelines; two patents
+      detail: Single-cell and functional genomics for TREM2, oncology and immunology; company-wide NGS pipelines; two patent families
     - years: 2014 – 2017
       role: Postdoctoral Fellow, UCSF
       detail: Single-cell RNA-seq methods for lung injury, regeneration and fibrosis; NIH Lung Repair Consortium young investigator
