@@ -5,10 +5,13 @@
 
 hero:
   title: Prediction and agentic bioinformatics for biotech teams
-  pitch: >
-    Attention Bio builds bioinformatic tools and provides consulting services. We offer expertise in many areas including: machine-learning
-    models on disease perturbation data, agentic workflows that run analyses
-    reproducibly, data structures and systems for custom AI and ML tools, and general bioinformatic analysis across a wide range of disease and drug discovery fields.
+  pitch: |
+    Attention Bio builds bioinformatic tools and provides consulting services
+    for disease research and drug discovery.
+
+    Our expertise includes machine-learning models for perturbation data,
+    reproducible agentic workflows, data systems for custom AI and ML tools,
+    and general bioinformatic analysis.
   button_main: Contact
   button_second: See what we can do
 
