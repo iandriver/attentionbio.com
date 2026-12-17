@@ -6,14 +6,14 @@
 hero:
   title: Prediction and agentic bioinformatics for biotech teams
   pitch: >
-    Attention Bio is the consultancy of **Ian Driver, PhD**. I build machine-learning
-    models on disease perturbation data, and agent workflows that run analyses
-    reproducibly and keep a record of what was tried.
-  button_main: Start a project
-  button_second: See the work
+    Attention Bio builds bioinformatic tools and provides consulting services. We offer expertise in many areas including: machine-learning
+    models on disease perturbation data, agentic workflows that run analyses
+    reproducibly, data structures and systems for custom AI and ML tools, and general bioinformatic analysis across a wide range of disease and drug discovery fields.
+  button_main: Contact
+  button_second: See what we can do
 
 services:
-  heading: Four kinds of work, all built to be checked
+  heading: Areas of expertise
   # The four icons follow this order. A fifth service would show without an icon.
   items:
     - title: ML models for disease perturbations
@@ -24,12 +24,11 @@ services:
         on held-out perturbations against simple baselines.
     - title: Agentic bioinformatics
       text: >
-        Coding agents that run real pipelines, remember what was already tried and
-        record where each result came from. A second agent reviews the first.
+        Scientific AI system design: hypothesis driven flow, record of work, logging exactly what was done and results. Multi agent coordination and review.
     - title: Single-cell and multi-omics pipelines
       text: >
         Nextflow and WDL pipelines from FASTQ to annotated cells, with aligner and QC
-        choices benchmarked on your data rather than taken on faith.
+        choices benchmarked and logged not chosen at random and not hidden from end data analysis.
     - title: Target and biomarker evidence
       text: >
         Ranked target lists that combine human genetics, expression atlases and
