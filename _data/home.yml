@@ -4,7 +4,7 @@
 # Keep the indentation (spaces, not tabs) exactly as it is.
 
 hero:
-  title: Prediction and agentic bioinformatics for biotech teams
+  title: Prediction models and AI-agent bioinformatics for biotech teams
   pitch: |
     Attention Bio builds bioinformatic tools and provides consulting services
     for disease research and drug discovery.
@@ -27,11 +27,13 @@ services:
         on held-out perturbations against simple baselines.
     - title: Agentic bioinformatics
       text: >
-        Scientific AI system design: hypothesis driven flow, record of work, logging exactly what was done and results. Multi agent coordination and review.
+        AI agent systems for research that start from a hypothesis, log every
+        step and result, and have agents check each other's work.
     - title: Single-cell and multi-omics pipelines
       text: >
         Nextflow and WDL pipelines from FASTQ to annotated cells, with aligner and QC
-        choices benchmarked and logged not chosen at random and not hidden from end data analysis.
+        choices benchmarked and recorded, so whoever analyzes the data can see what
+        was chosen and why.
     - title: Target and biomarker evidence
       text: >
         Ranked target lists that combine human genetics, expression atlases and
@@ -43,9 +45,9 @@ work:
     - tag: In vivo perturbation screens · Gordian Biotechnology
       name: Screening hundreds of genetic perturbations in living animals
       text: >
-        At Gordian I led the bioinformatics team and built sequencing and
-        perturbation-assignment pipelines for an in vivo mosaic screening
-        platform. Pooled AAV libraries deliver genetic perturbations into
+        Our founder led the bioinformatics team at Gordian Biotechnology,
+        building sequencing and perturbation-assignment pipelines for an in vivo
+        mosaic screening platform. Pooled AAV libraries deliver genetic perturbations into
         diseased tissues, and single-cell RNA sequencing measures their
         transcriptomic effects. The platform was demonstrated in mouse models
         of pulmonary fibrosis and in horses with osteoarthritis.
@@ -89,10 +91,12 @@ work:
         Find public human RNA sequencing datasets by asking your agent
         for the tissue, disease or measurement you need, then trace
         the results back to the original samples and source records.
-        Run the catalog and its MCP tools on your own computer.
+        Use the free hosted API, or run the catalog on your own computer.
       facts:
         - number: MCP
           label: for Claude, Codex and compatible agent clients
+        - number: Free
+          label: hosted API, 200 requests a month
         - number: Local
           label: downloadable catalog and analysis tools
       links:
@@ -117,7 +121,7 @@ work:
       text: >
         A JAX rewrite of the ACTINN classifier with saved references and
         chunked prediction. In a local benchmark, a saved reference
-        labelled 524,699 cells in 31 seconds on a laptop.
+        labeled 524,699 cells in 31 seconds on a laptop.
       links:
         - text: github.com/iandriver/actinn-jax · MIT license
           url: https://github.com/iandriver/actinn-jax
@@ -152,14 +156,14 @@ blog:
 about:
   heading: From the bench to the cluster
   text: |
-    I trained as a stem-cell biologist, first at the bench at GE Global Research and in a PhD at Columbia, then moved into computation at UCSF, where I built some of the early single-cell RNA-seq analyses for lung regeneration and fibrosis.
+    Ian Driver, PhD, founded Attention Bio in 2026. Our background runs from stem-cell biology at the bench to early single-cell RNA-seq of lung regeneration at UCSF, computational biology at Amgen, and seven years leading bioinformatics for in vivo perturbation screens at Gordian Biotechnology.
 
-    At Amgen I led computational biology for the Alzheimer's TREM2 program and worked on oncology and immunology projects. I am a co-inventor on patent families for [TREM2](https://patents.google.com/patent/US11186636B2/en) and [LILRB1/2](https://patents.google.com/patent/US12624106B2/en). At Gordian I spent seven years building the bioinformatics behind in vivo perturbation screens. Since mid-2026 I've been consulting on AI for biology, including contributions to [rustar-aligner](https://github.com/iandriver/rustar-aligner), an agent-assisted Rust reimplementation of STAR featured in a [multi-institution field report](https://doi.org/10.64898/2026.07.29.741496) on agentic AI in scientific computing.
+    That work includes patent families for [TREM2](https://patents.google.com/patent/US11186636B2/en) and [LILRB1/2](https://patents.google.com/patent/US12624106B2/en). More recently we contributed to [rustar-aligner](https://github.com/iandriver/rustar-aligner), a Rust rewrite of the STAR aligner built with AI agents and described in a [multi-institution field report](https://doi.org/10.64898/2026.07.29.741496).
 
-    I now work with a small number of teams at a time.
+    We work with a small number of teams at a time.
   facts:
-    - number: 10+ years
-      label: computational biology in biotech
+    - number: 12 years
+      label: in computational biology
     - number: 2 patent families
       label: TREM2 and LILRB1/2
     - number: 18 papers
@@ -189,7 +193,7 @@ about:
 contact:
   heading: Have data and a question?
   text: >
-    Send a few lines about the data and the decision it should inform. I'll reply
-    within two business days with whether I can help and how I'd start.
+    Send a few lines about the data and the decision it should inform. We'll reply
+    within two business days with whether we can help and how we'd start.
   email: ian@attentionbio.com
   location: Based in Michigan, working with teams anywhere.
