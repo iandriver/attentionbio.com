@@ -1,9 +1,9 @@
 ---
 layout: post
 title: "A bigger GWAS changed the answer at MS4A, and it points to splicing"
-summary: "In microglia the MS4A expression signal and the Alzheimer's signal looked like different variants. Against a 2026 GWAS five times larger they line up, and the closest match is splicing."
+summary: "In microglia the MS4A expression signal and the Alzheimer's signal looked like different variants. In a 2026 analysis with a larger GWAS and other microglial datasets they line up, and the closest match is splicing."
 description: "Colocalization at the MS4A Alzheimer's locus in microglia, and how the answer changed when a larger 2026 GWAS replaced the 2022 one."
-deck: The same microglial data gave two opposite answers against two different GWAS. Only one of them was well powered on both sides.
+deck: Two colocalizations at the same locus gave opposite answers. Both the Alzheimer's study and the microglial datasets differ between them, so neither change alone is the explanation.
 date: 2026-12-22
 read_time: about 9 minutes
 image: /blog/ms4a-microglia/figures/ms4a_coloc.png
@@ -51,17 +51,19 @@ But colocalization against the 2022 Alzheimer's GWAS, then the largest available
 
 Then the Alzheimer's side of the comparison changed. Uffelmann and colleagues published a GWAS with 109,479 cases, roughly five times the effective sample size of the 2022 study, and 127 loci against 75. [[8]](https://doi.org/10.1038/s41586-026-11206-y) Their own colocalization panel runs the same test against brain QTL datasets, counting a gene as high confidence at a probability of 0.8 or more.
 
-At MS4A, their microglial signals colocalize.
+At MS4A, the microglial signals in their panel colocalize. These are not the SingleBrain eQTLs: the panel draws on other microglial datasets, and on splicing as well as expression.
 
-<figure><a href="ms4a-microglia/figures/ms4a_coloc.png"><img src="ms4a-microglia/figures/ms4a_coloc.png" alt="Bar chart of colocalization probabilities. The monocyte eQTL scores 0.987 against the 2022 GWAS and the two microglial eQTLs below 0.001, while against the 2026 GWAS five microglial signals score 0.83 to 0.97, the top three of them splicing." loading="lazy"></a><figcaption>Figure 3. The probability that a microglial QTL and the Alzheimer's signal share one variant. The top three rows are my own colocalizations against the 2022 GWAS; the rest are from the 2026 paper's supplementary colocalization results, which use the 0.8 threshold shown. The two bars marked "< 0.001" are the same SingleBrain eQTLs that scored 0.999 for two <em>different</em> variants.</figcaption></figure>
+<figure><a href="ms4a-microglia/figures/ms4a_coloc.png"><img src="ms4a-microglia/figures/ms4a_coloc.png" alt="Bar chart of colocalization probabilities. The monocyte eQTL scores 0.987 against the 2022 GWAS and the two microglial eQTLs below 0.001, while against the 2026 GWAS five microglial signals score 0.83 to 0.97, the top three of them splicing." loading="lazy"></a><figcaption>Figure 3. The probability that a microglial QTL and the Alzheimer's signal share one variant. The top three rows are my own colocalizations against the 2022 GWAS; the rest are read from the 2026 paper's Supplementary Data 9, which uses the 0.8 threshold shown. The two blocks differ on both sides, the Alzheimer's study and the microglial datasets, so they are not a controlled comparison. The two bars marked "< 0.001" are the SingleBrain eQTLs that scored 0.999 for two <em>different</em> variants.</figcaption></figure>
 
-The three strongest matches are splicing QTLs: a variant that changes which version of the MS4A6A RNA gets made rather than how much of it. Splicing is how a cell cuts and joins an RNA into one of several versions of the same gene, and a change in splicing need not change the total. Two splice events in microglia from de Paiva Lopes and colleagues score 0.965 and 0.903, and an alternative 5′ end in the long-read isoMiGA atlas scores 0.835. [[9]](https://doi.org/10.1038/s41588-025-02099-0) Expression QTLs colocalize too, at 0.884 and 0.832 in two other microglial datasets, and their direction is positive: more MS4A6A goes with more risk. Lowering MS4A6A is the protective direction.
+The three strongest matches are splicing QTLs: a variant that changes which version of the MS4A6A RNA gets made rather than how much of it. Splicing is how a cell cuts and joins an RNA into one of several versions of the same gene, and a change in splicing need not change the total. Two splice events in microglia from de Paiva Lopes and colleagues score 0.965 and 0.903, and an alternative 5′ end in the long-read isoMiGA atlas scores 0.835. [[9]](https://doi.org/10.1038/s41588-025-02099-0) Expression QTLs colocalize too, at 0.884 and 0.832 in two other microglial datasets, and their direction is positive: more MS4A6A goes with more risk. Read forward, that predicts that lowering MS4A6A would be protective. It is a prediction from genetics, not a demonstration that the drug works that way.
 
-"Expression in microglia does not explain the risk" was therefore a property of the comparison, not of the locus.
+"Expression in microglia does not explain the risk" was therefore a property of one comparison, not of the locus.
 
 ## A colocalization is a claim about two studies, not about a locus
 
 Both results are correct as computed. Colocalization asks whether two association signals are best explained by one shared variant, and it needs the signals on both sides to be resolved well enough to tell variants apart. SingleBrain fixed the power problem on the QTL side. The 2022 GWAS was still the limit on the disease side, and at this locus that was enough to return a confident "different variants".
+
+Two things differ between the comparisons, though, and the honest version says so: the Alzheimer's study is larger, and the microglial datasets are not the same ones. Running the SingleBrain eQTLs against the 2026 GWAS would isolate the effect of the GWAS. Nobody has published that, so how much of the reversal the larger GWAS accounts for is open.
 
 The trap is that this does not look like a null. A null announces itself as uninformative. "Probability 0.999 that these are different variants" reads as an answer, and I took it as one until the GWAS grew.
 
@@ -83,7 +85,7 @@ Compute the smallest detectable effect before reading a null QTL. At p < 0.05 an
 
 Count donors, not samples. MiGA's 255 samples come from 100 people across several brain regions.
 
-Re-run a colocalization when either side gets bigger. A confident "different variants" is as dependent on power as a null is, and it does not announce itself.
+Re-run a colocalization when either side gets bigger, changing one side at a time. A confident "different variants" is as dependent on power as a null is, and it does not announce itself. Where both the disease study and the QTL panel change at once, the result is a new answer, not an explanation of the old one.
 
 ## Sources
 
