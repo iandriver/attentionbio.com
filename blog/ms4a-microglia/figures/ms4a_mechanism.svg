@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 330" width="1120" height="330" role="img" aria-label="Flow diagram: the protective rs1582763-A allele lowers MS4A4A and MS4A6A activity in microglia, which frees DAP12 and raises TREM2 at the cell surface, which raises soluble TREM2 and lowers Alzheimer's risk. A callout notes that the second step was measured in microglia in 2026, most strongly as a splicing effect.">
+<style>
+  .t { font-family: Inter, "Helvetica Neue", Helvetica, Arial, sans-serif; }
+  .box { fill: #ffffff; stroke: #b9a8cc; stroke-width: 1.6; }
+  .boxq { fill: #ffffff; stroke: #c9566c; stroke-width: 2.2; }
+  .hd { font-size: 15px; font-weight: 600; fill: #2a2430; }
+  .bd { font-size: 14px; fill: #4a4350; }
+  .ttl { font-size: 15px; font-weight: 600; fill: #2a2430; }
+  .q { font-size: 14px; fill: #4a4350; }
+  .qh { font-size: 14px; font-weight: 600; fill: #2a2430; }
+  .ar { stroke: #8f7aa8; stroke-width: 2.4; fill: none; }
+</style>
+<rect width="1120" height="330" fill="#fbf9f6"/>
+<text class="t ttl" x="20" y="30">The proposed route from the MS4A risk variant to Alzheimer's risk</text>
+
+<defs>
+  <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M0 0 L10 5 L0 10 z" fill="#8f7aa8"/>
+  </marker>
+</defs>
+
+<rect class="box" x="20" y="60" width="230" height="104" rx="10"/>
+<text class="t hd" x="40" y="94">rs1582763-A</text>
+<text class="t bd" x="40" y="118">the protective allele,</text>
+<text class="t bd" x="40" y="138">carried by about a third</text>
+<text class="t bd" x="40" y="158">of people</text>
+
+<path class="ar" d="M254 112 H 284" marker-end="url(#ah)"/>
+
+<rect class="box" x="290" y="60" width="230" height="104" rx="10"/>
+<text class="t hd" x="310" y="94">Less MS4A4A</text>
+<text class="t hd" x="310" y="114">and MS4A6A activity</text>
+<text class="t bd" x="310" y="140">in microglia, the brain's</text>
+<text class="t bd" x="310" y="160">immune cells</text>
+
+<path class="ar" d="M524 112 H 554" marker-end="url(#ah)"/>
+
+<rect class="box" x="560" y="60" width="230" height="104" rx="10"/>
+<text class="t hd" x="580" y="94">TREM2 freed</text>
+<text class="t bd" x="580" y="120">MS4A6A stops blocking</text>
+<text class="t bd" x="580" y="140">DAP12, so more TREM2</text>
+<text class="t bd" x="580" y="160">reaches the surface</text>
+
+<path class="ar" d="M794 112 H 824" marker-end="url(#ah)"/>
+
+<rect class="box" x="830" y="60" width="230" height="104" rx="10"/>
+<text class="t hd" x="850" y="94">Lower risk</text>
+<text class="t bd" x="850" y="120">more soluble TREM2</text>
+<text class="t bd" x="850" y="140">in spinal fluid, lower</text>
+<text class="t bd" x="850" y="160">risk, later onset</text>
+
+<path d="M405 168 V 206" stroke="#8f7aa8" stroke-width="1.6" stroke-dasharray="5 4" fill="none"/>
+<text class="t qh" x="290" y="232">Measured in microglia in 2026</text>
+<text class="t q" x="290" y="256">Against the 2026 GWAS, microglial splicing signals at MS4A6A match</text>
+<text class="t q" x="290" y="276">the disease signal most closely, and expression signals match too.</text>
+<text class="t q" x="290" y="296">Higher MS4A6A goes with higher risk, so lowering it is the protective direction.</text>
+</svg>
