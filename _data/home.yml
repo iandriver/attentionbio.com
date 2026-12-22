@@ -146,8 +146,6 @@ blog:
   # Published posts are listed automatically from the blog folder.
   # These show underneath as "Coming soon" with no link.
   coming_soon:
-    - title: "Choosing a cell-type annotator: accuracy ties, cost doesn't"
-      summary: Eleven annotation methods run on a laptop. The best ones land close together on accuracy and far apart on run time.
     - title: "Agents rewrote STAR in Rust: notes on OpenAI's field report"
       summary: Notes on OpenAI's field report on agent-assisted scientific software, which features the rustar-aligner port.
 
